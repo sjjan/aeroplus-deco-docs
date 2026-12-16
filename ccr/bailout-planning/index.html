@@ -2117,9 +2117,28 @@
 <h2 id="using-the-diluent-as-bailout">Using the diluent as bailout<a class="headerlink" href="#using-the-diluent-as-bailout" title="Anchor link to this section">&para;</a></h2>
 <p>A common minimal-bailout setup (Halcyon Symbios and similar) is to breathe the <strong>diluent open-circuit</strong> through the bailout valve as your deep bailout gas. Enable this with:</p>
 <blockquote>
-<p>☑ <strong>Use diluent as an open-circuit bailout gas</strong></p>
+<p>☑ <strong>Diluent doubles as OC bailout</strong></p>
 </blockquote>
-<p>When ticked, AeroPlus Deco adds your diluent to the bailout gas pool and breathes it open-circuit — no setpoint, no oxygen boost, just the raw diluent mix at depth. A <strong>descent reserve</strong> (default 50 bar) is held back, since the diluent has already done work keeping the loop topped up on the way down.</p>
+<p>You find it in the <strong>Closed Circuit Setup</strong> card, under <em>Bailout planning</em>, just below the Independent and Group buttons. It is off by default and saved for each plan.</p>
+<table>
+<thead>
+<tr>
+<th>Your unit</th>
+<th>Setting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chest mount, where large back cylinders feed the loop and also serve as bailout</td>
+<td>Tick it</td>
+</tr>
+<tr>
+<td>Rebreather with a small diluent cylinder and separate bailout cylinders</td>
+<td>Leave it unticked. The diluent is then left out of the bailout completely</td>
+</tr>
+</tbody>
+</table>
+<p>When ticked, AeroPlus Deco adds your diluent to the bailout gas pool and breathes it open-circuit — no setpoint, no oxygen boost, just the raw diluent mix at depth. A <strong>diluent reserve</strong> (default 50 bar) is held back, since the diluent has already done work keeping the loop topped up on the way down. The bailout card shows the pressure that is left <strong>after</strong> this reserve: a cylinder filled to 230 bar appears as 180 bar.</p>
 <p>Because the diluent is usually your <em>leanest</em> (most hypoxic) gas, the plan starts the bailout on the diluent and switches to richer carried gases as you ascend. If the diluent holds too little gas for its part, see <a href="#when-a-gas-is-too-small">when a gas is too small</a>.</p>
 <h2 id="the-bailout-decompression-schedule">The bailout decompression schedule<a class="headerlink" href="#the-bailout-decompression-schedule" title="Anchor link to this section">&para;</a></h2>
 <p>The schedule is shown as an open-circuit stop table, in the same runtime-based format as the main deco plan:</p>
@@ -2195,7 +2214,7 @@
 <p>The card still shows total litres, but the total does not decide the result:</p>
 <ul>
 <li><strong>Required</strong> — total open-circuit volume to surface from the worst point, including every gas-switch pause.</li>
-<li><strong>Available</strong> — usable volume across the bailout cylinders in the schedule (and the diluent, less its descent reserve, if diluent-bailout is on).</li>
+<li><strong>Available</strong> — usable volume across the bailout cylinders in the schedule (and the diluent, less its reserve, if diluent-bailout is on).</li>
 </ul>
 <p>If a gas falls short, the banner turns <strong>red</strong> and names it:</p>
 <blockquote>
@@ -2205,7 +2224,11 @@
 <p class="admonition-title">Why a large total isn't enough</p>
 <p>Picture a 120 m dive with a 3 ℓ cylinder of 10/70 and plenty of 18/45, 50 % and O₂. There may be enough litres in total, but you can't breathe the 18/45 until 78 m. The 10/70 has to last from 120 m to there, and it doesn't. Before <strong>v2026-12-16a</strong> the app compared totals only and could call such a set sufficient. Recalculate CCR plans you made with an older version.</p>
 </div>
-<p>Cylinders with the <strong>same mix</strong> count as one supply. Each cylinder is also drawn as a gas bar, so you can see which one does the work and where the margin is. A gas that runs short is marked <strong>OVER</strong>. See <a href="../../planning/reading-the-output/">reading the output</a> for the bar conventions.</p>
+<p>Cylinders with the <strong>same mix</strong> count as one supply. Each cylinder is also drawn as a gas bar, so you can see which one does the work and where the margin is. Blue is gas used, grey is gas left. A gas that runs short is marked <strong>OVER</strong>. See <a href="../../planning/reading-the-output/">reading the output</a> for the bar conventions.</p>
+<div class="admonition info">
+<p class="admonition-title">Why one gas can be nearly empty while another is nearly full</p>
+<p>The app switches to the richest usable gas and stays on it, because that gives the shortest ascent. Most gas goes on the last long stop. Bailing out from 35 m with 22/10 and 50 %, you switch at 21 m. An 18-minute stop at 6 m then uses about 580 ℓ of the 50 % at 20 ℓ/min, while the 22/10 is hardly touched.</p>
+</div>
 <h3 id="when-a-gas-is-too-small">When a gas is too small<a class="headerlink" href="#when-a-gas-is-too-small" title="Anchor link to this section">&para;</a></h3>
 <p>If a gas can't cover its part, the app tries the ascent again <strong>without that gas</strong> and recalculates all stops. If the remaining gases get you to the surface, it uses that schedule and says which gas it left out. This usually means a longer ascent, because you stay on a leaner gas for longer.</p>
 <p>If that doesn't work either, the result stays red.</p>
@@ -2291,7 +2314,7 @@
 <ul>
 <li><strong>A short gas is all or nothing.</strong> The app does not split a stop between a nearly empty cylinder and another gas. It uses a gas for its whole part, or leaves it out.</li>
 <li><strong>It assumes you execute perfectly.</strong> The numbers assume you bail at the planned worst point, breathe at the emergency SAC, ascend at exactly the set rate, and hit every stop. Real emergencies are messier and real consumption is usually higher — plan conservatively.</li>
-<li><strong>Single failure.</strong> Like rock bottom, the model covers one loop failure for one diver. Cascading problems need more margin.</li>
+<li><strong>Single failure.</strong> Like rock bottom, the model covers one loop failure for one diver, and counts on every bailout gas you have selected. Cascading problems need more margin.</li>
 </ul>
 <h2 id="practical-tips">Practical tips<a class="headerlink" href="#practical-tips" title="Anchor link to this section">&para;</a></h2>
 <ul>

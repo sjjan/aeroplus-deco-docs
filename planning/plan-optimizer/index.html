@@ -1171,6 +1171,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#a-smaller-cylinder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A smaller cylinder
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#a-different-bailout-set" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1824,6 +1835,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#a-smaller-cylinder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A smaller cylinder
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#a-different-bailout-set" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1909,9 +1931,18 @@
 <li><strong>Density</strong> — each bailout gas on open circuit at the deepest point where you breathe it.</li>
 <li><strong>Deep bailout O₂</strong> — whether it can carry more O₂ within your working PPO₂ limit.</li>
 <li><strong>Switched-off cylinders</strong> — whether ticking one would make the bailout sufficient, or shorter by 2 minutes or more.</li>
-<li><strong>Unused or oversized cylinders</strong> — gas you could leave behind or carry in a smaller cylinder.</li>
+<li><strong>Unused cylinders</strong> — gas the ascent never uses, so you could leave it behind.</li>
+<li><strong>Oversized cylinders</strong> — see <a href="#a-smaller-cylinder">smaller cylinder</a> below.</li>
+<li><strong>Nearly empty cylinders</strong> — a gas that uses more than 90 % of what you carry. If another selected gas can take over, the optimizer names it and shows how much is left: <em>"50/0 uses 90% of what you carry. If it runs low, you can go back to 22/10, which has 2007 ℓ left. Stops on it take longer."</em> If no other gas can, it says there is little margin.</li>
 <li><strong>Gas switches</strong> — where helium would keep the switch inside the rule of fifths.</li>
 </ul>
+<h3 id="a-smaller-cylinder">A smaller cylinder<a class="headerlink" href="#a-smaller-cylinder" title="Anchor link to this section">&para;</a></h3>
+<p>If a gas uses less than 40 % of what you carry, the optimizer may suggest less of it:</p>
+<blockquote>
+<p>💡 22/10 uses only 13% of what you carry. A cylinder of two thirds the size still covers this bailout with 50 bar left, counting on all your selected bailout gases.</p>
+</blockquote>
+<p>It only appears if a cylinder two thirds the size, filled to the same pressure, covers that gas's part of the bailout and still has 50 bar left. If you carry several cylinders of the same mix, it checks whether one fewer is enough.</p>
+<p>The check counts on <strong>every bailout gas you have selected</strong>, including the diluent if <strong>Diluent doubles as OC bailout</strong> is ticked. It does not plan for losing one of them. To see what happens without a certain cylinder, untick it and look at the bailout again.</p>
 <h3 id="a-different-bailout-set">A different bailout set<a class="headerlink" href="#a-different-bailout-set" title="Anchor link to this section">&para;</a></h3>
 <p>The app also tries combinations of gases on your exact dive. It shows one in a single line when:</p>
 <ul>
