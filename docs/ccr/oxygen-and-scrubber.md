@@ -34,7 +34,7 @@ The app still reports a **maximum loop TTS** under the ascent trigger — the lo
 
 ### How it's checked
 
-Exactly as on open circuit, the app re-runs the full plan repeatedly, lengthening the last bottom segment a little more on each pass (a binary search), so every trial is a complete, valid schedule. At each trial it checks whether an open-circuit bailout from that point would still be covered by the gas you carry — see [Bailout planning](bailout-planning.md).
+Exactly as on open circuit, the app re-runs the full plan repeatedly, lengthening the last bottom segment a little more on each pass (a binary search), so every trial is a complete, valid schedule. At each trial it recalculates the open-circuit bailout ascent from that point and checks that every gas still covers its own part — see [Bailout planning](bailout-planning.md).
 
 This check applies in **independent** bailout mode only. In **group** mode, bailout sufficiency is the team's responsibility and is not used as a limit, so no maximum loop TTS is bound by gas at all.
 

@@ -88,9 +88,17 @@ Andy Davis's method explicitly doesn't apply to CCR — rebreather divers breath
 
 Add cylinders with the **bailout** role in the Gas & cylinders card. Choose between Independent and Group bailout modes in the Closed Circuit Setup card. See [Bailout planning](ccr/bailout-planning.md).
 
+### Why does the app say my bailout is insufficient when I carry enough litres in total?
+
+Each gas must cover its own part of the ascent. Spare shallow gas can't replace a deep gas that runs out, because you can't breathe it at that depth. The message names the gas that is short. See [Is your bailout enough?](ccr/bailout-planning.md#is-your-bailout-enough).
+
+### My CCR plan was sufficient before and now it isn't. Why?
+
+Until v2026-12-16a the app compared total litres. It now checks every gas separately, which is stricter. The maximum loop TTS uses the same check, so it can also be lower than before.
+
 ### Why doesn't the runtime schedule show bailout gases?
 
-Bailout is contingency only — the planned dive uses the loop. The runtime schedule shows what you'll actually breathe; bailout is in the gas plan card for reference and sufficiency checks.
+Bailout is contingency only — the planned dive uses the loop. The runtime schedule shows what you'll actually breathe; the bailout schedule has its own **Bailout** card.
 
 ---
 

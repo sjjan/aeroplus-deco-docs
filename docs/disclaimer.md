@@ -64,7 +64,7 @@ Closed-circuit rebreather diving is significantly more complex than open circuit
 
 Oxygen consumption and scrubber endurance are **not calculated** by the app. Managing your O₂ supply and absorbent duration is entirely yours — either can end a dive well before your bailout gas or decompression obligation does.
 
-The bailout sufficiency check is a calculation, not a complete validation — it does not verify that you have the right *type* of gas for the depth ranges involved, only that the volume is sufficient. Verify mix compatibility manually.
+The bailout check is a calculation, not a complete validation. It checks volume per gas and whether a gas is breathable at each depth, based on the mixes and limits you entered. It cannot know what is really in your cylinders or how you breathe under stress. Analyze every gas and confirm the schedule against a second planner.
 
 ## Model conservatism
 

@@ -141,12 +141,16 @@ In CCR mode, the cards expand with rebreather-specific information:
 
 - **Diluent PPO₂** in the runtime schedule
 - **Loop density** in the Limits table
-- **Bailout sufficiency check** and the open-circuit bailout schedule (independent bailout mode)
+- **Bailout sufficiency check** and the open-circuit bailout schedule (independent bailout mode), checked for every gas separately
 - **Maximum loop TTS**, bounded by bailout gas only
 
 Oxygen consumption and scrubber endurance are not shown — see [Oxygen & scrubber](../ccr/oxygen-and-scrubber.md).
 
 See [CCR overview](../ccr/index.md) for details.
+
+## Plan optimizer
+
+The last card lists suggestions for your gases and cylinders, on both OC and CCR. It only gives advice and changes nothing. See [Plan optimizer](plan-optimizer.md).
 
 ## Sharing the calculated plan
 

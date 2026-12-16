@@ -20,7 +20,7 @@ If this is the first time you've enabled CCR for a plan, you get:
 |---|---|---|---|
 | Diluent (bottom) | 18/60 hypoxic trimix | 3.0 ℓ | 232 bar |
 | Oxygen | 100/0 | 3.0 ℓ | 200 bar |
-| Bailout | 21/35 trimix | 11.1 ℓ | 232 bar |
+| Bailout | 16/58 trimix | 11.1 ℓ | 232 bar |
 
 These are starting points — adjust to your actual unit, mix, and bailout configuration.
 
@@ -70,8 +70,8 @@ A per-segment SP override is possible from the segment editor.
 
 Two options:
 
-- **Independent** — each diver carries enough bailout to ascend solo on OC from max depth. The app validates this.
-- **Group** — bailout is the team's collective gas; sufficiency is the team's responsibility. The app **does not** validate group totals — that's a planning step done outside the app.
+- **Independent** — each diver carries enough bailout to ascend solo on OC from the worst point of the dive. The app checks this for every gas separately.
+- **Group** — bailout is the team's collective gas; sufficiency is the team's responsibility. The app **does not** check group volumes — that's a planning step done outside the app. It does warn if the listed gases leave a depth uncovered or if none is breathable at the surface. This is the default.
 
 If you select **Group**, a warning banner reminds you that gas validation is your responsibility.
 

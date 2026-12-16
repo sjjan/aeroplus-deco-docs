@@ -51,7 +51,7 @@ OC gas carried in case of rebreather failure. Not used by the deco algorithm in 
 
 ### Oxygen (CCR only)
 
-Pure O₂ in the rebreather's O₂ cylinder, used by the loop for setpoint maintenance. Tracked for O₂ consumption and remaining duration.
+Pure O₂ in the rebreather's O₂ cylinder, used by the loop for setpoint maintenance. For reference only: the app does not calculate O₂ consumption. See [Oxygen & scrubber](../ccr/oxygen-and-scrubber.md).
 
 ## Enabling / disabling gases
 

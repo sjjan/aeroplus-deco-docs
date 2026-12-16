@@ -31,18 +31,19 @@ AeroPlus Deco cannot *calculate* ICD risk, so it does not pretend to. What it ca
 The app raises a **Note** (the soft blue "Notes for this plan" panel — *not* a red/amber warning) when an open-circuit gas switch meets **all** of the following:
 
 - you are leaving a **helium-containing** mix;
-- the switch **increases** the nitrogen fraction;
-- it happens **deeper than 24 m**; and
+- the switch **increases** the nitrogen fraction; and
 - the resulting rise in inspired nitrogen partial pressure **at that depth** is roughly **0.5 ata or more**.
 
 That last condition is the important one: it scales the trigger by depth automatically, so a big nitrogen jump is judged by its actual pressure swing rather than by the percentage change alone.
 
-!!! info "What it will *not* flag"
-    The standard tech deco switches — **EAN50 at 21 m** and **100 % O₂ at 6 m** — are accepted, near-universal practice. They sit shallower than the 24 m gate, so they will **never** trigger the note, even from a helium-rich bottom mix like 15/55. The note is reserved for genuinely unusual choices, such as dropping to an intermediate nitrogen-rich trimix, or toward air, at a deep stop (e.g. 35–45 m).
+!!! info "Standard switches can trigger it too"
+    There is no depth limit, so **EAN50 at 21 m** from a helium-rich mix can also raise the note. That switch is widely accepted practice. The note tells you how large the nitrogen jump is; it doesn't say the switch is wrong.
 
 The note names the switch and the computed nitrogen jump, e.g. *"switching from 10/70 to 21/35 at 45 m raises inspired N₂ by about 1.33 ata… consider a smaller nitrogen step or a shallower switch."*
 
-**Scope:** the check is **open-circuit only**. On a closed-circuit rebreather you stay on the loop and the loop's inert content changes gradually with setpoint and diluent — there is no abrupt breathing-gas swap to counter-diffuse. (CCR *bailout* switches are a possible future extension.)
+**Scope:** this note is **open-circuit only**. On the loop there is no abrupt breathing-gas swap to counter-diffuse.
+
+The [Plan optimizer](../planning/plan-optimizer.md) looks at switches as well, including **CCR bailout** switches. It uses the **rule of fifths**: the rise in nitrogen should be no more than one fifth of the drop in helium. If a switch exceeds that, it suggests how much helium to add. This is stricter than the note, so you may see a suggestion without a note. The extra helium has a price: in the Bühlmann model it usually makes the ascent longer.
 
 ### Practical guidance
 

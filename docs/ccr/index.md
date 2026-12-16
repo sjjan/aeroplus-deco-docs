@@ -13,7 +13,8 @@ When CCR mode is active:
 
 - **[Setup](setup.md)** — activating CCR mode and configuring cylinders
 - **[Setpoints](setpoints.md)** — surface SP, switch depth, bottom SP, deco SP, per-segment override
-- **[Bailout planning](bailout-planning.md)** — independent vs group bailout, sufficiency check
+- **[Bailout planning](bailout-planning.md)** — independent vs group bailout, sufficiency check per gas
+- **[Plan optimizer](../planning/plan-optimizer.md)** — suggestions for diluent and bailout gases
 - **[Oxygen & scrubber](oxygen-and-scrubber.md)** — why neither is calculated, and what bounds the maximum loop TTS instead
 
 ## Key differences from OC
