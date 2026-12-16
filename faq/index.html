@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -914,6 +914,8 @@
       
         
       
+        
+      
     
     
     
@@ -1039,6 +1041,34 @@
     
   
     Reading the output
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../planning/plan-optimizer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plan optimizer
   
 
     
@@ -1839,6 +1869,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#why-does-the-app-say-my-bailout-is-insufficient-when-i-carry-enough-litres-in-total" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does the app say my bailout is insufficient when I carry enough litres in total?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#my-ccr-plan-was-sufficient-before-and-now-it-isnt-why" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        My CCR plan was sufficient before and now it isn't. Why?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#why-doesnt-the-runtime-schedule-show-bailout-gases" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2322,6 +2374,28 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#why-does-the-app-say-my-bailout-is-insufficient-when-i-carry-enough-litres-in-total" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why does the app say my bailout is insufficient when I carry enough litres in total?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#my-ccr-plan-was-sufficient-before-and-now-it-isnt-why" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        My CCR plan was sufficient before and now it isn't. Why?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#why-doesnt-the-runtime-schedule-show-bailout-gases" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2605,8 +2679,12 @@
 <p>Andy Davis's method explicitly doesn't apply to CCR — rebreather divers breathe an optimal mix throughout, so there's no "off-gassing jump" at gas switches that need to be matched to a first stop. See <a href="../concepts/andy-davis-method/#why-this-doesnt-apply-to-ccr">Andy Davis method → Why this doesn't apply to CCR</a>.</p>
 <h3 id="how-do-i-set-up-bailout-cylinders">How do I set up bailout cylinders?<a class="headerlink" href="#how-do-i-set-up-bailout-cylinders" title="Anchor link to this section">&para;</a></h3>
 <p>Add cylinders with the <strong>bailout</strong> role in the Gas &amp; cylinders card. Choose between Independent and Group bailout modes in the Closed Circuit Setup card. See <a href="../ccr/bailout-planning/">Bailout planning</a>.</p>
+<h3 id="why-does-the-app-say-my-bailout-is-insufficient-when-i-carry-enough-litres-in-total">Why does the app say my bailout is insufficient when I carry enough litres in total?<a class="headerlink" href="#why-does-the-app-say-my-bailout-is-insufficient-when-i-carry-enough-litres-in-total" title="Anchor link to this section">&para;</a></h3>
+<p>Each gas must cover its own part of the ascent. Spare shallow gas can't replace a deep gas that runs out, because you can't breathe it at that depth. The message names the gas that is short. See <a href="../ccr/bailout-planning/#is-your-bailout-enough">Is your bailout enough?</a>.</p>
+<h3 id="my-ccr-plan-was-sufficient-before-and-now-it-isnt-why">My CCR plan was sufficient before and now it isn't. Why?<a class="headerlink" href="#my-ccr-plan-was-sufficient-before-and-now-it-isnt-why" title="Anchor link to this section">&para;</a></h3>
+<p>Until v2026-12-16a the app compared total litres. It now checks every gas separately, which is stricter. The maximum loop TTS uses the same check, so it can also be lower than before.</p>
 <h3 id="why-doesnt-the-runtime-schedule-show-bailout-gases">Why doesn't the runtime schedule show bailout gases?<a class="headerlink" href="#why-doesnt-the-runtime-schedule-show-bailout-gases" title="Anchor link to this section">&para;</a></h3>
-<p>Bailout is contingency only — the planned dive uses the loop. The runtime schedule shows what you'll actually breathe; bailout is in the gas plan card for reference and sufficiency checks.</p>
+<p>Bailout is contingency only — the planned dive uses the loop. The runtime schedule shows what you'll actually breathe; the bailout schedule has its own <strong>Bailout</strong> card.</p>
 <hr />
 <h2 id="tools">Tools<a class="headerlink" href="#tools" title="Anchor link to this section">&para;</a></h2>
 <h3 id="best-mix-shows-a-different-result-than-i-expected-why">Best mix shows a different result than I expected — why?<a class="headerlink" href="#best-mix-shows-a-different-result-than-i-expected-why" title="Anchor link to this section">&para;</a></h3>
@@ -2746,10 +2824,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

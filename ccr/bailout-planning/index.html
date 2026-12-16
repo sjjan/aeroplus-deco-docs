@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -914,6 +914,8 @@
       
         
       
+        
+      
     
     
     
@@ -1039,6 +1041,34 @@
     
   
     Reading the output
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planning/plan-optimizer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plan optimizer
   
 
     
@@ -1390,6 +1420,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#more-than-five-hours" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More than five hours
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1415,6 +1456,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Is your bailout enough?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#when-a-gas-is-too-small" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When a gas is too small
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1425,6 +1483,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Surface and hypoxic-gas warnings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-hypoxic-deep-bailout-gas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A hypoxic deep bailout gas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1859,6 +1934,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#more-than-five-hours" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        More than five hours
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1884,6 +1970,23 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Is your bailout enough?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#when-a-gas-is-too-small" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        When a gas is too small
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1894,6 +1997,23 @@
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="Surface and hypoxic-gas warnings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-hypoxic-deep-bailout-gas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A hypoxic deep bailout gas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -1968,7 +2088,7 @@
 
 <h1 id="bailout-planning">Bailout planning<a class="headerlink" href="#bailout-planning" title="Anchor link to this section">&para;</a></h1>
 <p>On a closed-circuit rebreather, <strong>bailout</strong> is the open-circuit gas you breathe if the loop becomes untrustworthy — a flooded scrubber, a controller failure, a hypoxic or hyperoxic loop, anything that means you can no longer breathe the unit. From that moment you are an open-circuit diver, and you must still complete your full decompression obligation on the gas you carry.</p>
-<p>AeroPlus Deco plans for exactly that. When you bail out at the deepest point of the dive, it <strong>recomputes the whole decompression schedule on open circuit</strong> using your bailout gases, and tells you whether what you're carrying is enough to reach the surface.</p>
+<p>AeroPlus Deco plans for exactly that. It <strong>recomputes the whole decompression schedule on open circuit</strong> using your bailout gases, and tells you for <strong>each gas</strong> whether you carry enough to reach the surface.</p>
 <div class="admonition warning">
 <p class="admonition-title">Why this is its own calculation</p>
 <p>The decompression you owe on open circuit is <strong>not</strong> the same as the loop schedule. On the loop you breathe an optimal high-PPO₂ mix at every stop, so you off-gas quickly. On open circuit you breathe fixed cylinder mixes, the inert load is higher, and the obligation grows. Reusing the loop TTS for bailout would <strong>understate</strong> the gas and time you actually need. AeroPlus Deco re-runs the plan on the bailout gas instead — so the bailout numbers are usually longer and gassier than the loop figures, and that is correct.</p>
@@ -1989,34 +2109,34 @@
 </tr>
 <tr>
 <td><strong>Group / team</strong></td>
-<td>The team shares bailout, so a single diver's cylinders need not cover the entire obligation alone. The detailed per-diver OC schedule is not assumed in this mode.</td>
+<td>The team shares bailout, so a single diver's cylinders need not cover the entire obligation alone. The app doesn't build a per-diver schedule or judge the volume, but it still warns if the listed gases leave a depth uncovered.</td>
 </tr>
 </tbody>
 </table>
-<p>The bailout decompression schedule described on this page is produced in <strong>independent</strong> mode — the standard, most conservative assumption.</p>
+<p>The bailout decompression schedule described on this page is produced in <strong>independent</strong> mode — the most conservative assumption. <strong>Group</strong> is the default when you first switch a plan to CCR, so choose Independent if you want the schedule.</p>
 <h2 id="using-the-diluent-as-bailout">Using the diluent as bailout<a class="headerlink" href="#using-the-diluent-as-bailout" title="Anchor link to this section">&para;</a></h2>
 <p>A common minimal-bailout setup (Halcyon Symbios and similar) is to breathe the <strong>diluent open-circuit</strong> through the bailout valve as your deep bailout gas. Enable this with:</p>
 <blockquote>
 <p>☑ <strong>Use diluent as an open-circuit bailout gas</strong></p>
 </blockquote>
 <p>When ticked, AeroPlus Deco adds your diluent to the bailout gas pool and breathes it open-circuit — no setpoint, no oxygen boost, just the raw diluent mix at depth. A <strong>descent reserve</strong> (default 50 bar) is held back, since the diluent has already done work keeping the loop topped up on the way down.</p>
-<p>Because the diluent is usually your <em>leanest</em> (most hypoxic) gas, the plan starts the bailout on the diluent at maximum depth and switches to richer carried gases as you ascend — the natural open-circuit progression.</p>
+<p>Because the diluent is usually your <em>leanest</em> (most hypoxic) gas, the plan starts the bailout on the diluent and switches to richer carried gases as you ascend. If the diluent holds too little gas for its part, see <a href="#when-a-gas-is-too-small">when a gas is too small</a>.</p>
 <h2 id="the-bailout-decompression-schedule">The bailout decompression schedule<a class="headerlink" href="#the-bailout-decompression-schedule" title="Anchor link to this section">&para;</a></h2>
 <p>The schedule is shown as an open-circuit stop table, in the same runtime-based format as the main deco plan:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>→   75.0   19 min   +2     18/60 (dil)
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>↗   36.0   22 min   +3     18/60 (dil)
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>→   36.0   24 min   +2     18/60 (dil)
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>⊙   33.0   26 min   +2     ⊙ 16/58
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>→   30.0   28 min   +2     16/58
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a> …
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>⊙   21.0   34 min   +2     ⊙ 50/0
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>→   18.0   36 min   +2     50/0
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a> …
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>⊙    6.0   52 min   +2     ⊙ 100/0
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>→    6.0   60 min   +8     100/0
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>→    3.0   78 min   +18    100/0
-<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>↗    0.0   78 min   +0     100/0
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>→   60.0   22 min   +2     18/60 (dil)
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>↗   30.0   25 min   +3     18/60 (dil)
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>→   30.0   26 min   +1     18/60 (dil)
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>↗   21.0   29 min   +3     18/60 (dil)
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>⊙   21.0   30 min   +1     ⊙ 50/0
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>→   18.0   32 min   +2     50/0
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>→   15.0   35 min   +3     50/0
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>→   12.0   39 min   +4     50/0
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>→    9.0   46 min   +7     50/0
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>⊙    6.0   48 min   +2     ⊙ 100/0
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>→    6.0   69 min   +21    100/0
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>↗    0.0   71 min   +2     100/0
 </code></pre></div>
+<p><em>Example: bailing out after 20 min at 60 m, with the 18/60 diluent as deep bailout plus 50 % and O₂.</em></p>
 <table>
 <thead>
 <tr>
@@ -2049,13 +2169,14 @@
 </table>
 <p>A few things about how the table reads:</p>
 <ul>
-<li><strong>The runtime continues from the dive.</strong> Bailout is assumed from the most critical point — the end of the bottom phase, just before ascent — so the Runtime column begins at that dive runtime rather than restarting at zero. The total bailout TTS (time from bailout to the surface) is shown in the summary line directly below the table.</li>
+<li><strong>The runtime continues from the dive.</strong> Bailout is checked at the <strong>end of each level</strong> of the dive, at that level's real depth, and the card shows the worst case. So the Runtime column begins at that dive runtime rather than restarting at zero. The total bailout TTS (time from bailout to the surface) is the headline figure above the table.</li>
 <li><strong>3 m ascents are folded in.</strong> A single 3 m step between stops is only a few seconds, so it isn't drawn as its own line — its time is rolled into the next stop's duration. A larger gap (where intermediate levels were skipped) keeps its own ascent (↗) line, and the first ascent to the first stop and the final ascent to the surface are always shown.</li>
 <li><strong>Durations are whole minutes</strong>, derived from the rounded runtimes, so they always sum to the runtime without drift.</li>
 </ul>
 <h3 id="gas-switches-cost-time">Gas switches cost time<a class="headerlink" href="#gas-switches-cost-time" title="Anchor link to this section">&para;</a></h3>
 <p>Every ⊙ row is a real open-circuit gas switch and is charged your configured <strong>Gas switch time</strong> — the pause while you change regulators and confirm the new gas. That pause is added to the runtime and to the gas required, exactly as it would be in the water.</p>
-<p>This includes the <strong>diluent → carried-gas handoff</strong>. When you are bailed out on the diluent and its usable volume runs out, the plan switches you to the next carried gas that is still breathable at that depth. AeroPlus Deco models this as a genuine ⊙ switch at the handoff depth, with the switch time and switch gas accounted for — not as a free, instant change.</p>
+<h3 id="more-than-five-hours">More than five hours<a class="headerlink" href="#more-than-five-hours" title="Anchor link to this section">&para;</a></h3>
+<p>If the ascent takes more than <strong>5 hours</strong> on your bailout gases, the app stops and reports <strong>not decompressible</strong> instead of printing endless shallow stops. This happens when the only gas you have left for the shallow stops carries too much inert gas. More of the same gas doesn't solve it; a richer gas does.</p>
 <h2 id="bailout-tts-vs-maximum-loop-tts">Bailout TTS vs maximum loop TTS<a class="headerlink" href="#bailout-tts-vs-maximum-loop-tts" title="Anchor link to this section">&para;</a></h2>
 <p>Two different time-to-surface figures appear for a CCR plan, and they answer different questions:</p>
 <ul>
@@ -2064,25 +2185,65 @@
 </ul>
 <p>They are deliberately separate: one is your escape plan, the other is your loop endurance.</p>
 <h2 id="is-your-bailout-enough">Is your bailout enough?<a class="headerlink" href="#is-your-bailout-enough" title="Anchor link to this section">&para;</a></h2>
-<p>Beneath the schedule, AeroPlus Deco compares what the bailout obligation needs against what you carry:</p>
-<blockquote>
-<p>✓ Bailout sufficient: 7015 ℓ available, 3702 ℓ required</p>
-</blockquote>
+<p>AeroPlus Deco checks <strong>every gas separately</strong>. The bailout is only sufficient when all of these are true:</p>
 <ul>
-<li><strong>Required</strong> — total open-circuit volume to surface from the worst point, at the <strong>emergency SAC</strong> rate, including every gas-switch pause.</li>
-<li><strong>Available</strong> — usable volume across your bailout cylinders (and the diluent, less its descent reserve, if diluent-bailout is on).</li>
+<li>each gas holds enough for its own part of the ascent;</li>
+<li>no gas is breathed where it is hypoxic or above your max deco PPO₂;</li>
+<li>at least one gas is breathable at the surface;</li>
+<li>the ascent finishes within 5 hours.</li>
 </ul>
-<p>If required exceeds available, the banner turns <strong>red</strong> — carry more bailout, a larger cylinder, or shorten/shallow the dive.</p>
-<p>Each bailout cylinder is also drawn as a standard gas bar (used / reserve / unused against a 0-to-fill scale), so you can see at a glance which bottle does the work and where the margin is. See <a href="../../planning/reading-the-output/">reading the output</a> for the bar conventions.</p>
+<p>The card still shows total litres, but the total does not decide the result:</p>
+<ul>
+<li><strong>Required</strong> — total open-circuit volume to surface from the worst point, including every gas-switch pause.</li>
+<li><strong>Available</strong> — usable volume across the bailout cylinders in the schedule (and the diluent, less its descent reserve, if diluent-bailout is on).</li>
+</ul>
+<p>If a gas falls short, the banner turns <strong>red</strong> and names it:</p>
+<blockquote>
+<p>10/70 needs 2527 ℓ, carried 630 ℓ.</p>
+</blockquote>
+<div class="admonition info">
+<p class="admonition-title">Why a large total isn't enough</p>
+<p>Picture a 120 m dive with a 3 ℓ cylinder of 10/70 and plenty of 18/45, 50 % and O₂. There may be enough litres in total, but you can't breathe the 18/45 until 78 m. The 10/70 has to last from 120 m to there, and it doesn't. Before <strong>v2026-12-16a</strong> the app compared totals only and could call such a set sufficient. Recalculate CCR plans you made with an older version.</p>
+</div>
+<p>Cylinders with the <strong>same mix</strong> count as one supply. Each cylinder is also drawn as a gas bar, so you can see which one does the work and where the margin is. A gas that runs short is marked <strong>OVER</strong>. See <a href="../../planning/reading-the-output/">reading the output</a> for the bar conventions.</p>
+<h3 id="when-a-gas-is-too-small">When a gas is too small<a class="headerlink" href="#when-a-gas-is-too-small" title="Anchor link to this section">&para;</a></h3>
+<p>If a gas can't cover its part, the app tries the ascent again <strong>without that gas</strong> and recalculates all stops. If the remaining gases get you to the surface, it uses that schedule and says which gas it left out. This usually means a longer ascent, because you stay on a leaner gas for longer.</p>
+<p>If that doesn't work either, the result stays red.</p>
 <h2 id="surface-and-hypoxic-gas-warnings">Surface and hypoxic-gas warnings<a class="headerlink" href="#surface-and-hypoxic-gas-warnings" title="Anchor link to this section">&para;</a></h2>
 <p>Bailout gas only helps if you can breathe it:</p>
 <ul>
-<li><strong>Nothing breathable at the surface</strong> — if even your richest bailout gas has a PPO₂ below the hypoxic floor (default 0.16) at 0 m, the plan flags it in red. You would need a richer gas to safely breathe at and just below the surface.</li>
+<li><strong>Nothing breathable at the surface</strong> — if even your richest bailout gas has a PPO₂ below the hypoxic floor (default 0.18) at 0 m, the plan flags it in red. You need a richer gas to finish the ascent, so the bailout is not sufficient.</li>
 <li><strong>Hypoxic diluent</strong> — if the diluent (used as bailout) is too lean to breathe shallow, the plan notes the approximate depth above which it is no longer safe, so you know you must already be on a richer gas by then.</li>
 </ul>
 <p>This mirrors the <strong>Diluent PPO₂</strong> column in the runtime schedule — see <a href="../setpoints/#reading-setpoints-in-the-output">setpoints</a>.</p>
+<h3 id="a-hypoxic-deep-bailout-gas">A hypoxic deep bailout gas<a class="headerlink" href="#a-hypoxic-deep-bailout-gas" title="Anchor link to this section">&para;</a></h3>
+<p>Deep dives need a lean bailout gas. At 120 m, 10 % O₂ is about the most you can breathe within PPO₂ 1.4, but a 10 % mix is hypoxic above about 8 m. You therefore need at least one other gas that takes over before that depth and is breathable to the surface.</p>
+<p>The app checks the whole range from your maximum depth to the surface and names any gap, in both independent and group mode:</p>
+<table>
+<thead>
+<tr>
+<th>Bailout gases</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10/70 only</td>
+<td>0–7 m not covered</td>
+</tr>
+<tr>
+<td>10/70 + O₂</td>
+<td>7 m not covered: the 10/70 is already hypoxic and O₂ is only usable from 6 m</td>
+</tr>
+<tr>
+<td>10/70 + 50 % (+ O₂)</td>
+<td>Covered from 120 m to the surface</td>
+</tr>
+</tbody>
+</table>
+<p>Covering every depth is the first step. Each gas must also hold enough volume for its part of the ascent.</p>
 <h2 id="where-to-find-it-in-the-app">Where to find it in the app<a class="headerlink" href="#where-to-find-it-in-the-app" title="Anchor link to this section">&para;</a></h2>
-<p>In CCR mode the bailout content sits at the <strong>bottom of the plan output</strong>, in its own card (titled <strong>Bailout</strong>), below the gas plan and ascent trigger. The full bailout schedule, the sufficiency banner, the per-cylinder bars, and any warnings are all there. The schedule is also included in the <strong>print / PDF report</strong>.</p>
+<p>In CCR mode the bailout content has its own card (titled <strong>Bailout</strong>), below the gas plan and ascent trigger. The <a href="../../planning/plan-optimizer/">Plan optimizer</a> follows it with suggestions. The full bailout schedule, the sufficiency banner, the per-cylinder bars, and any warnings are all there. The schedule is also included in the <strong>print / PDF report</strong>.</p>
 <h2 id="settings-that-feed-the-calculation">Settings that feed the calculation<a class="headerlink" href="#settings-that-feed-the-calculation" title="Anchor link to this section">&para;</a></h2>
 <table>
 <thead>
@@ -2094,7 +2255,7 @@
 <tbody>
 <tr>
 <td><strong>Gas usage emergency</strong> (emergency SAC)</td>
-<td>Consumption rate for the whole bailout ascent</td>
+<td>Consumption rate for the whole bailout ascent, or only for the first minutes if you have limited the elevated rate. Your normal and deco rates then apply to the rest</td>
 </tr>
 <tr>
 <td><strong>Bailout switch time</strong></td>
@@ -2102,11 +2263,15 @@
 </tr>
 <tr>
 <td><strong>Gas switch time</strong></td>
-<td>The pause at every subsequent OC gas switch, including the diluent handoff</td>
+<td>The pause at every subsequent OC gas switch</td>
 </tr>
 <tr>
 <td><strong>Max deco PPO₂</strong></td>
 <td>The depth at which each richer gas becomes usable</td>
+</tr>
+<tr>
+<td><strong>Max working PPO₂</strong></td>
+<td>The warning limit for the gas you breathe first, at depth</td>
 </tr>
 <tr>
 <td><strong>Ascent speed</strong></td>
@@ -2124,15 +2289,14 @@
 <p>The bailout schedule is a planning aid, not gospel. <strong>Confirm every bailout plan against a trusted desktop planner</strong> (e.g. MultiDeco) before relying on it in the water. The in-app figures are conservative and agree well in testing, but you are responsible for the plan you dive.</p>
 </div>
 <ul>
-<li><strong>Volume handoff is a proxy.</strong> The depth at which the diluent hands off to a carried gas is apportioned from the diluent's usable volume, not from a second independent decompression run. It is a sound estimate of <em>where</em> you'll switch, not a re-solved stop schedule.</li>
-<li><strong>Stop lengths aren't re-timed for the switch minute.</strong> The gas-switch pause is added to TTS and to gas required, but individual stop durations are not recomputed for the small extra time spent at the switch depth. The effect on the obligation is negligible.</li>
+<li><strong>A short gas is all or nothing.</strong> The app does not split a stop between a nearly empty cylinder and another gas. It uses a gas for its whole part, or leaves it out.</li>
 <li><strong>It assumes you execute perfectly.</strong> The numbers assume you bail at the planned worst point, breathe at the emergency SAC, ascend at exactly the set rate, and hit every stop. Real emergencies are messier and real consumption is usually higher — plan conservatively.</li>
-<li><strong>Single failure from max depth.</strong> Like rock bottom, the model covers one loop failure at the deepest point. Cascading problems need more margin.</li>
+<li><strong>Single failure.</strong> Like rock bottom, the model covers one loop failure for one diver. Cascading problems need more margin.</li>
 </ul>
 <h2 id="practical-tips">Practical tips<a class="headerlink" href="#practical-tips" title="Anchor link to this section">&para;</a></h2>
 <ul>
 <li><strong>Carry a useful deep bailout.</strong> A very lean deep mix (e.g. 16/58) breathed open-circuit produces enormous, impractical shallow stops — it is a poor standalone bailout. Make sure your bailout progression includes gases rich enough to clear the obligation in sensible time.</li>
-<li><strong>Watch the first switch depth.</strong> If your only breathable shallow gas comes on late, your deep bailout has to carry more of the dive — check the required-vs-available margin.</li>
+<li><strong>Watch the first switch depth.</strong> If your only breathable shallow gas comes on late, your deep bailout has to carry more of the dive — check its own bar in the Bailout card.</li>
 <li><strong>Re-check after any change.</strong> Changing depth, bottom time, diluent, or bailout fill re-runs the schedule. Glance at the sufficiency banner each time.</li>
 </ul>
 <div class="admonition note">
@@ -2219,10 +2383,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

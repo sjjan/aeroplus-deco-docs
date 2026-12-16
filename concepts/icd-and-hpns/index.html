@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1077,6 +1077,8 @@
       
         
       
+        
+      
     
     
     
@@ -1202,6 +1204,34 @@
     
   
     Reading the output
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../planning/plan-optimizer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Plan optimizer
   
 
     
@@ -1958,17 +1988,17 @@
 <p>The app raises a <strong>Note</strong> (the soft blue "Notes for this plan" panel — <em>not</em> a red/amber warning) when an open-circuit gas switch meets <strong>all</strong> of the following:</p>
 <ul>
 <li>you are leaving a <strong>helium-containing</strong> mix;</li>
-<li>the switch <strong>increases</strong> the nitrogen fraction;</li>
-<li>it happens <strong>deeper than 24 m</strong>; and</li>
+<li>the switch <strong>increases</strong> the nitrogen fraction; and</li>
 <li>the resulting rise in inspired nitrogen partial pressure <strong>at that depth</strong> is roughly <strong>0.5 ata or more</strong>.</li>
 </ul>
 <p>That last condition is the important one: it scales the trigger by depth automatically, so a big nitrogen jump is judged by its actual pressure swing rather than by the percentage change alone.</p>
 <div class="admonition info">
-<p class="admonition-title">What it will <em>not</em> flag</p>
-<p>The standard tech deco switches — <strong>EAN50 at 21 m</strong> and <strong>100 % O₂ at 6 m</strong> — are accepted, near-universal practice. They sit shallower than the 24 m gate, so they will <strong>never</strong> trigger the note, even from a helium-rich bottom mix like 15/55. The note is reserved for genuinely unusual choices, such as dropping to an intermediate nitrogen-rich trimix, or toward air, at a deep stop (e.g. 35–45 m).</p>
+<p class="admonition-title">Standard switches can trigger it too</p>
+<p>There is no depth limit, so <strong>EAN50 at 21 m</strong> from a helium-rich mix can also raise the note. That switch is widely accepted practice. The note tells you how large the nitrogen jump is; it doesn't say the switch is wrong.</p>
 </div>
 <p>The note names the switch and the computed nitrogen jump, e.g. <em>"switching from 10/70 to 21/35 at 45 m raises inspired N₂ by about 1.33 ata… consider a smaller nitrogen step or a shallower switch."</em></p>
-<p><strong>Scope:</strong> the check is <strong>open-circuit only</strong>. On a closed-circuit rebreather you stay on the loop and the loop's inert content changes gradually with setpoint and diluent — there is no abrupt breathing-gas swap to counter-diffuse. (CCR <em>bailout</em> switches are a possible future extension.)</p>
+<p><strong>Scope:</strong> this note is <strong>open-circuit only</strong>. On the loop there is no abrupt breathing-gas swap to counter-diffuse.</p>
+<p>The <a href="../../planning/plan-optimizer/">Plan optimizer</a> looks at switches as well, including <strong>CCR bailout</strong> switches. It uses the <strong>rule of fifths</strong>: the rise in nitrogen should be no more than one fifth of the drop in helium. If a switch exceeds that, it suggests how much helium to add. This is stricter than the note, so you may see a suggestion without a note. The extra helium has a price: in the Bühlmann model it usually makes the ascent longer.</p>
 <h3 id="practical-guidance">Practical guidance<a class="headerlink" href="#practical-guidance" title="Anchor link to this section">&para;</a></h3>
 <ul>
 <li>Keep using the standard switches (50 % at 21 m, O₂ at 6 m). Nothing here changes that.</li>
@@ -2080,10 +2110,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
