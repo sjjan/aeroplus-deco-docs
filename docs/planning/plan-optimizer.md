@@ -31,8 +31,20 @@ It never changes anything. If a suggestion makes sense for your dive, change the
 - **Density** — each bailout gas on open circuit at the deepest point where you breathe it.
 - **Deep bailout O₂** — whether it can carry more O₂ within your working PPO₂ limit.
 - **Switched-off cylinders** — whether ticking one would make the bailout sufficient, or shorter by 2 minutes or more.
-- **Unused or oversized cylinders** — gas you could leave behind or carry in a smaller cylinder.
+- **Unused cylinders** — gas the ascent never uses, so you could leave it behind.
+- **Oversized cylinders** — see [smaller cylinder](#a-smaller-cylinder) below.
+- **Nearly empty cylinders** — a gas that uses more than 90 % of what you carry. If another selected gas can take over, the optimizer names it and shows how much is left: *"50/0 uses 90% of what you carry. If it runs low, you can go back to 22/10, which has 2007 ℓ left. Stops on it take longer."* If no other gas can, it says there is little margin.
 - **Gas switches** — where helium would keep the switch inside the rule of fifths.
+
+### A smaller cylinder
+
+If a gas uses less than 40 % of what you carry, the optimizer may suggest less of it:
+
+> 💡 22/10 uses only 13% of what you carry. A cylinder of two thirds the size still covers this bailout with 50 bar left, counting on all your selected bailout gases.
+
+It only appears if a cylinder two thirds the size, filled to the same pressure, covers that gas's part of the bailout and still has 50 bar left. If you carry several cylinders of the same mix, it checks whether one fewer is enough.
+
+The check counts on **every bailout gas you have selected**, including the diluent if **Diluent doubles as OC bailout** is ticked. It does not plan for losing one of them. To see what happens without a certain cylinder, untick it and look at the bailout again.
 
 ### A different bailout set
 

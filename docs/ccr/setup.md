@@ -75,6 +75,10 @@ Two options:
 
 If you select **Group**, a warning banner reminds you that gas validation is your responsibility.
 
+### Diluent as bailout
+
+Tick **Diluent doubles as OC bailout** if your diluent cylinder also serves as bailout, as on a chest-mount unit fed by large back cylinders. A **Diluent reserve** field appears (default 50 bar); that pressure is held back and the rest counts as bailout. Leave it unticked if you carry separate bailout cylinders. See [using the diluent as bailout](bailout-planning.md#using-the-diluent-as-bailout).
+
 ## Switching between OC and CCR
 
 Each plan has both an OC and a CCR cylinder configuration, preserved separately:

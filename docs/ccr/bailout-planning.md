@@ -22,9 +22,16 @@ The bailout decompression schedule described on this page is produced in **indep
 
 A common minimal-bailout setup (Halcyon Symbios and similar) is to breathe the **diluent open-circuit** through the bailout valve as your deep bailout gas. Enable this with:
 
-> ☑ **Use diluent as an open-circuit bailout gas**
+> ☑ **Diluent doubles as OC bailout**
 
-When ticked, AeroPlus Deco adds your diluent to the bailout gas pool and breathes it open-circuit — no setpoint, no oxygen boost, just the raw diluent mix at depth. A **descent reserve** (default 50 bar) is held back, since the diluent has already done work keeping the loop topped up on the way down.
+You find it in the **Closed Circuit Setup** card, under *Bailout planning*, just below the Independent and Group buttons. It is off by default and saved for each plan.
+
+| Your unit | Setting |
+|---|---|
+| Chest mount, where large back cylinders feed the loop and also serve as bailout | Tick it |
+| Rebreather with a small diluent cylinder and separate bailout cylinders | Leave it unticked. The diluent is then left out of the bailout completely |
+
+When ticked, AeroPlus Deco adds your diluent to the bailout gas pool and breathes it open-circuit — no setpoint, no oxygen boost, just the raw diluent mix at depth. A **diluent reserve** (default 50 bar) is held back, since the diluent has already done work keeping the loop topped up on the way down. The bailout card shows the pressure that is left **after** this reserve: a cylinder filled to 230 bar appears as 180 bar.
 
 Because the diluent is usually your *leanest* (most hypoxic) gas, the plan starts the bailout on the diluent and switches to richer carried gases as you ascend. If the diluent holds too little gas for its part, see [when a gas is too small](#when-a-gas-is-too-small).
 
@@ -92,7 +99,7 @@ AeroPlus Deco checks **every gas separately**. The bailout is only sufficient wh
 The card still shows total litres, but the total does not decide the result:
 
 - **Required** — total open-circuit volume to surface from the worst point, including every gas-switch pause.
-- **Available** — usable volume across the bailout cylinders in the schedule (and the diluent, less its descent reserve, if diluent-bailout is on).
+- **Available** — usable volume across the bailout cylinders in the schedule (and the diluent, less its reserve, if diluent-bailout is on).
 
 If a gas falls short, the banner turns **red** and names it:
 
@@ -101,7 +108,10 @@ If a gas falls short, the banner turns **red** and names it:
 !!! info "Why a large total isn't enough"
     Picture a 120 m dive with a 3 ℓ cylinder of 10/70 and plenty of 18/45, 50 % and O₂. There may be enough litres in total, but you can't breathe the 18/45 until 78 m. The 10/70 has to last from 120 m to there, and it doesn't. Before **v2026-12-16a** the app compared totals only and could call such a set sufficient. Recalculate CCR plans you made with an older version.
 
-Cylinders with the **same mix** count as one supply. Each cylinder is also drawn as a gas bar, so you can see which one does the work and where the margin is. A gas that runs short is marked **OVER**. See [reading the output](../planning/reading-the-output.md) for the bar conventions.
+Cylinders with the **same mix** count as one supply. Each cylinder is also drawn as a gas bar, so you can see which one does the work and where the margin is. Blue is gas used, grey is gas left. A gas that runs short is marked **OVER**. See [reading the output](../planning/reading-the-output.md) for the bar conventions.
+
+!!! info "Why one gas can be nearly empty while another is nearly full"
+    The app switches to the richest usable gas and stays on it, because that gives the shortest ascent. Most gas goes on the last long stop. Bailing out from 35 m with 22/10 and 50 %, you switch at 21 m. An 18-minute stop at 6 m then uses about 580 ℓ of the 50 % at 20 ℓ/min, while the 22/10 is hardly touched.
 
 ### When a gas is too small
 
@@ -155,7 +165,7 @@ In CCR mode the bailout content has its own card (titled **Bailout**), below the
 
 - **A short gas is all or nothing.** The app does not split a stop between a nearly empty cylinder and another gas. It uses a gas for its whole part, or leaves it out.
 - **It assumes you execute perfectly.** The numbers assume you bail at the planned worst point, breathe at the emergency SAC, ascend at exactly the set rate, and hit every stop. Real emergencies are messier and real consumption is usually higher — plan conservatively.
-- **Single failure.** Like rock bottom, the model covers one loop failure for one diver. Cascading problems need more margin.
+- **Single failure.** Like rock bottom, the model covers one loop failure for one diver, and counts on every bailout gas you have selected. Cascading problems need more margin.
 
 ## Practical tips
 
