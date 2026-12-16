@@ -2123,7 +2123,7 @@
 </code></pre></div>
 <p>This represents the planned pause to switch regulators, verify the mix, and stabilise. The duration (default 1 min) is configurable in <strong>Settings → Gas switch time</strong>.</p>
 <h2 id="stop-durations-and-rounding">Stop durations and rounding<a class="headerlink" href="#stop-durations-and-rounding" title="Anchor link to this section">&para;</a></h2>
-<p>The algorithm computes raw stop durations as decimals, then rounds each stop <em>up</em> to the nearest whole minute — matching dive computers like Shearwater. Total deco time and total runtime follow from the rounded stops.</p>
+<p>The algorithm computes raw stop durations as decimals, then rounds each stop <em>up</em> to the nearest whole minute. Total deco time and total runtime follow from the rounded stops.</p>
 <h2 id="stop-interval">Stop interval<a class="headerlink" href="#stop-interval" title="Anchor link to this section">&para;</a></h2>
 <p>Decompression stops sit on a fixed <strong>3 m grid</strong> — 3, 6, 9, 12, 15, 18, 21, 24… metres — the standard used by the great majority of agencies and dive computers.</p>
 <h2 id="last-stop">Last stop<a class="headerlink" href="#last-stop" title="Anchor link to this section">&para;</a></h2>
@@ -2132,7 +2132,7 @@
 <p>AeroPlus Deco follows the decompression <strong>ceiling</strong> as a continuous curve and lists a stop only at the depths where the model actually requires you to wait. If, by the time you reach a given depth, your tissues have already off-gassed enough that no time is owed there, that depth simply does not appear in the schedule.</p>
 <p>This is why a plan can show a first stop at 18 m and then the next at 9 m, with nothing at 15 m or 12 m. It is not a missing stop — the obligation at those depths has genuinely fallen to zero.</p>
 <p>The effect is clearest right after a gas switch. Moving onto a rich decompression gas (say EAN50, or oxygen) sharply lowers the inert gas you are breathing and speeds up off-gassing, so the ceiling can rise past several stop depths during a single hold. A richer gas collapses the intermediate stops to nothing. This is ordinary gradient-factor behaviour, and it is why a modern dive computer will often show its first <em>real</em> stop at 9 m or 6 m on a dive where a much deeper first stop might have been expected.</p>
-<p>Some other planners and computers present the same ascent differently: they print a line at <strong>every</strong> stop interval from the first stop to the surface and apply a <strong>minimum stop of one minute</strong> to any depth that carries even a few seconds of obligation — a "trapeze" ladder (18, 15, 12, 9, 6, 3 m, each at least a minute). AeroPlus Deco does not insert these one-minute placeholders, so its list is shorter and shows larger gaps between the stops it does print. The underlying decompression is identical; only the presentation differs, and the figures that matter — total decompression time and time-to-surface — come out the same either way.</p>
+<p>AeroPlus Deco does not insert one-minute placeholder stops at every interval between the first stop and the surface. The list therefore shows only the stops you actually owe, sometimes with larger gaps between them.</p>
 <h2 id="ascent-rate-during-decompression">Ascent rate during decompression<a class="headerlink" href="#ascent-rate-during-decompression" title="Anchor link to this section">&para;</a></h2>
 <p>AeroPlus Deco uses two ascent rates, both set in <strong>Settings → Diver &amp; gas</strong>:</p>
 <ul>
