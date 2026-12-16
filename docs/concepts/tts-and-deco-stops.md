@@ -56,7 +56,7 @@ This represents the planned pause to switch regulators, verify the mix, and stab
 
 ## Stop durations and rounding
 
-The algorithm computes raw stop durations as decimals, then rounds each stop *up* to the nearest whole minute — matching dive computers like Shearwater. Total deco time and total runtime follow from the rounded stops.
+The algorithm computes raw stop durations as decimals, then rounds each stop *up* to the nearest whole minute. Total deco time and total runtime follow from the rounded stops.
 
 ## Stop interval
 
@@ -74,7 +74,7 @@ This is why a plan can show a first stop at 18 m and then the next at 9 m, with 
 
 The effect is clearest right after a gas switch. Moving onto a rich decompression gas (say EAN50, or oxygen) sharply lowers the inert gas you are breathing and speeds up off-gassing, so the ceiling can rise past several stop depths during a single hold. A richer gas collapses the intermediate stops to nothing. This is ordinary gradient-factor behaviour, and it is why a modern dive computer will often show its first *real* stop at 9 m or 6 m on a dive where a much deeper first stop might have been expected.
 
-Some other planners and computers present the same ascent differently: they print a line at **every** stop interval from the first stop to the surface and apply a **minimum stop of one minute** to any depth that carries even a few seconds of obligation — a "trapeze" ladder (18, 15, 12, 9, 6, 3 m, each at least a minute). AeroPlus Deco does not insert these one-minute placeholders, so its list is shorter and shows larger gaps between the stops it does print. The underlying decompression is identical; only the presentation differs, and the figures that matter — total decompression time and time-to-surface — come out the same either way.
+AeroPlus Deco does not insert one-minute placeholder stops at every interval between the first stop and the surface. The list therefore shows only the stops you actually owe, sometimes with larger gaps between them.
 
 ## Ascent rate during decompression
 

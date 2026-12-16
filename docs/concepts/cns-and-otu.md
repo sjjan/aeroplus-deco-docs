@@ -41,7 +41,7 @@ Once you leave the water and breathe normal air, your CNS loading begins to fall
 After roughly 24 hours the residual loading is treated as fully cleared (reset to zero).
 
 !!! note "A convention, not hard science"
-    The 90-minute half-time is widely used — Shearwater computers, the Erik Baker oxygen-toxicity equations, and most planners all apply it — but, like the CNS clock itself, it rests on a thin experimental basis rather than direct evidence. Treat the recovered figure as a planning estimate, in the same spirit as the rest of this page.
+    The 90-minute half-time is widely used, including in the Erik Baker oxygen-toxicity equations, but, like the CNS clock itself, it rests on a thin experimental basis rather than direct evidence. Treat the recovered figure as a planning estimate, in the same spirit as the rest of this page.
 
 **In AeroPlus Deco.** When you chain repetitive plans, the **Previous dive** card lets you enter your surface interval. The app decays the previous dive's surfacing CNS by the 90-minute half-time and carries the reduced value into the next plan as its starting CNS — and now also **shows that recovery on the card** (e.g. *"CNS recovery: 80 % → 40 % after this surface interval"*), so you can see the drop directly. OTU is handled separately and recovers far more slowly (see below).
 

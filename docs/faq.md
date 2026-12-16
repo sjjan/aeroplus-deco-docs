@@ -10,11 +10,11 @@ Common questions and answers. If your question isn't here, try the relevant conc
 
 ### Which decompression algorithm does it use?
 
-**Bühlmann ZHL-16C** with gradient factors (GF). This is the same model used by Shearwater (their default), Liquivision, OSTC, and many other tech computers, so AeroPlus Deco's output should align closely with what your computer shows.
+**Bühlmann ZHL-16C** with gradient factors (GF). It is a published, widely used model for technical diving. See [gradient factors](concepts/gradient-factors.md).
 
 ### Why doesn't AeroPlus Deco support VPM-B or RGBM?
 
-ZHL-16C-GF is the most validated, most reviewed, and most widely understood tech model. Adding alternative models introduces complexity, more places to disagree with other planners, and more diver confusion. We may add VPM-B in the future but it's not a near-term priority.
+ZHL-16C-GF is the most validated, most reviewed, and most widely understood tech model. Adding alternative models introduces complexity and more diver confusion. We may add VPM-B in the future but it's not a near-term priority.
 
 ### Does the app collect any data?
 

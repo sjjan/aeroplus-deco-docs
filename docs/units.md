@@ -47,7 +47,7 @@ Run the same dive in metric and imperial and the schedules will agree closely, b
 
 10 ft is 3.048 m, so an imperial stop sits fractionally deeper than its metric counterpart, and the last stop is 20 ft (6.096 m) rather than 6.00 m. Slightly deeper stops mean slightly slower off-gassing, so you may see a stop time differ by a minute, a gas switch land at 70 ft instead of 21 m, or CNS and OTU come out a point higher. Differences of this size are expected and correct — they reflect the grid you asked for, not a disagreement in the model.
 
-If you are cross-checking AeroPlus Deco against another planner, compare like with like: set both tools to the same unit system before reading anything into a discrepancy.
+When you verify a plan against a second source, use the same unit system in both.
 
 ## Entering decimals
 

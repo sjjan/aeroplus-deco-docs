@@ -70,4 +70,4 @@ If the set needs more than four cylinders, the app adds that this is more than o
 In **group** bailout mode, the optimizer shows what happens if one diver uses the whole listed set. It does not check whether the gas is enough for the team.
 
 !!! warning "Suggestions, not a plan"
-    The optimizer does not know your training, your team, your conditions or what gas you can get. Treat a suggestion as something to think about, and check the resulting plan against a trusted desktop planner before you dive it.
+    The optimizer does not know your training, your team, your conditions or what gas you can get. Treat a suggestion as something to think about, and verify the resulting plan against a second planning source before you dive it.

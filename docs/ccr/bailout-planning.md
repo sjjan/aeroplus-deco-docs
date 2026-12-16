@@ -161,7 +161,7 @@ In CCR mode the bailout content has its own card (titled **Bailout**), below the
 ## Caveats and limitations
 
 !!! warning "Cross-check before you rely on it"
-    The bailout schedule is a planning aid, not gospel. **Confirm every bailout plan against a trusted desktop planner** (e.g. MultiDeco) before relying on it in the water. The in-app figures are conservative and agree well in testing, but you are responsible for the plan you dive.
+    The bailout schedule is a planning aid, not gospel. **Verify every bailout plan against a second planning source** before relying on it in the water. You are responsible for the plan you dive.
 
 - **A short gas is all or nothing.** The app does not split a stop between a nearly empty cylinder and another gas. It uses a gas for its whole part, or leaves it out.
 - **It assumes you execute perfectly.** The numbers assume you bail at the planned worst point, breathe at the emergency SAC, ascend at exactly the set rate, and hit every stop. Real emergencies are messier and real consumption is usually higher — plan conservatively.
