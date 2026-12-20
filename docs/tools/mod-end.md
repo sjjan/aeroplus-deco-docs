@@ -24,7 +24,7 @@ The **Mix** display shows the combined `O₂/He` notation for clarity.
 | **EAD** | Equivalent Air Depth — N₂ narcotic only, He treated as inert (most agencies' planning standard) | Yellow > 40 m |
 | **END** | Equivalent Narcotic Depth — N₂ + O₂ both narcotic (GUE method) | Yellow > 40 m |
 | **EADD** | Equivalent Air *Density* Depth — at what air depth the same density would occur | Informational |
-| **Gas density** | At the target depth (15 °C reference) | Yellow ≥ 5.2 g/ℓ, red ≥ 6.2 g/ℓ |
+| **Gas density** | At the target depth (0 °C, 1 atm reference) | Yellow ≥ 5.2 g/ℓ, red ≥ 6.2 g/ℓ |
 
 ## Definitions
 
@@ -66,11 +66,10 @@ The air depth that produces the same gas density. Useful for density-conscious p
 ### Gas density
 
 ```
-density = (mix_MW ÷ 22.4) × (Pabs ÷ 1.01325)
-where mix_MW = 32 × fO₂ + 4 × fHe + 28 × fN₂
+density = (1.429 × fO₂ + 0.1785 × fHe + 1.251 × fN₂) × (Pabs ÷ 1.01325)
 ```
 
-The mass per litre of the mix at the target depth, computed at 15 °C reference.
+The mass per litre of the mix at the target depth, computed from gas densities at 0 °C and 1 atm, the same reference as the 5.2 / 6.2 g/ℓ limits.
 
 ## Worked example
 
@@ -80,17 +79,17 @@ Mix: **16/58 trimix** at **75 m**, PPO₂ limit 1.40
 |---|---|
 | MOD | 77 m (1.4 / 0.16 − 1) × 10 |
 | PPO₂ at depth | 1.36 ata (0.16 × 8.5) |
-| EAD | 13 m ((1−0.16−0.58) × 8.5 − 10) |
-| END | 26 m ((1−0.58) × 8.5 − 10) |
-| EADD | ~50 m |
-| Gas density | 5.06 g/ℓ |
+| EAD | 18 m ((1−0.16−0.58) ÷ 0.79 × 85 − 10) |
+| END | 26 m ((1−0.58) × 85 − 10) |
+| EADD | 33 m |
+| Gas density | 5.52 g/ℓ |
 
 Reading this:
 
 - MOD 77 m at 1.4 → fine, you're at 75 m so well within
-- EAD 13 m → minimal narcosis (vs air at 13 m), excellent
+- EAD 18 m → minimal narcosis (like air at 18 m), excellent
 - END 26 m → if you follow GUE method, still acceptable
-- Density 5.06 g/ℓ → green (just under 5.2 guideline)
+- Density 5.52 g/ℓ → yellow (above the 5.2 guideline, below the 6.2 limit); a little more helium would fix it
 
 ## Practical use
 

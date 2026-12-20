@@ -107,7 +107,7 @@ The calculator outputs:
 2. **Step 2**: Add 73.4 bar of Oxygen (fill to 73 bar)
 3. **Step 3**: Add 126.6 bar of Air (fill to 200 bar)
 
-Resulting mix: 50/0. Density at 21 m: 1.7 g/ℓ. PPO₂ at 21 m: 1.55. ✓
+Resulting mix: 50/0. Density at 21 m: 4.1 g/ℓ. PPO₂ at 21 m: 1.55. ✓
 
 ## Topping up — predicting the resulting mix
 

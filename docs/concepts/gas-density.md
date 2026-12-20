@@ -15,7 +15,7 @@ Above a certain density, the risk profile changes from "uncomfortable" to "dange
 
 | Density | Status | Reference |
 |---|---|---|
-| **≤ 5.2 g/ℓ** | Recommended ceiling | Mitchell & Anthony, 2018 |
+| **≤ 5.2 g/ℓ** | Recommended ceiling | Anthony & Mitchell, 2016 |
 | **6.2 g/ℓ** | Hard upper limit | Same source — beyond this, performance degrades sharply |
 
 ## How AeroPlus Deco reports it
@@ -24,7 +24,7 @@ The **Gas plan card → Limits table** lists the gas density at the deepest plan
 
 | Depth (m) | Mix | Density (g/ℓ) | PPO₂ |
 |---|---|---|---|
-| 75 | 16/58 | 5.14 | 1.34 |
+| 75 | 16/58 | 5.43 (orange) | 1.34 |
 
 Color coding:
 
@@ -35,7 +35,7 @@ Color coding:
 The same density value also appears as a warning in the **Critical warnings** banner at the top of the plan when it exceeds either threshold.
 
 !!! note "Reference temperature"
-    Densities in the app are computed at **15 °C** (a typical cold-water reference). Warm-water densities are slightly lower — the values reported are conservative.
+    Densities in the app are computed from gas densities at **0 °C and 1 atm** (O₂ 1.429, N₂ 1.251, He 0.1785 g/ℓ), multiplied by the absolute pressure at depth. The 5.2 and 6.2 g/ℓ limits use the same reference, so the numbers can be compared directly. Versions before v2026-12-20a used 15 °C, which showed densities about 5 % too low.
 
 ## Managing density with helium
 
@@ -59,15 +59,15 @@ Same logic applies for **Best diluent** in CCR mode — the loop density is comp
 
 A common confusion: a gas can have an acceptable PPO₂ at depth (so its MOD is fine) and *still* be too dense. PPO₂ and density are separate constraints. Check both.
 
-For example: EAN32 at 40 m has PPO₂ = 1.34 (fine) but density ~5.0 g/ℓ (also fine, just). At 45 m, density rises to 5.5 g/ℓ — already over guideline — even though the PPO₂ is still under 1.6. The MOD doesn't catch that.
+For example: EAN28 at 40 m has a PPO₂ of about 1.4 (fine), but its density is about 6.3 g/ℓ — over the 6.2 hard limit. The MOD doesn't catch that.
 
 ## Practical implications
 
-- **Use trimix earlier** than narcosis alone would dictate. By 40 m on air you're at 5+ g/ℓ density even though the EAD is shallow.
+- **Use trimix earlier** than narcosis alone would dictate. Air passes 5.2 g/ℓ at about 31 m and 6.2 g/ℓ at about 39 m.
 - **Density-check every bottom mix** before going deeper than planned.
 - **CCR loop density** is calculated for the loop gas composition at depth, not raw diluent. The loop tends to have less helium than the diluent at high setpoint (because the setpoint is more O₂), so loop density can be higher than diluent density.
 
 ## Further reading
 
-- Mitchell, S. J., & Anthony, G. (2018). *Recommendations for rescue of a submerged unresponsive compressed-gas diver.* (Includes the 5.2 / 6.2 g/ℓ recommendations.)
+- Anthony, G., & Mitchell, S. J. (2016). *Respiratory Physiology of Rebreather Diving.* (Source of the 5.2 / 6.2 g/ℓ recommendations.)
 - GUE — *Why we use helium and where we use it.*

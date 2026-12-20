@@ -22,7 +22,8 @@ The Best mix and analysis results:
 |---|---|
 | **Best mix** | The recommended O₂/He percentages (e.g. `16/57`). |
 | **MOD** | Max operating depth at the requested PPO₂. |
-| **N₂ fraction** (OC) | Balance gas; can show density warning if relevant. |
+| **N₂ fraction** (OC) | Balance gas, with the gas density below it and a warning above 5.2 or 6.2 g/ℓ. |
+| **Loop gas density** (CCR) | Density in the loop at the setpoint. Always shown, with Trimix on or off; above 5.2 g/ℓ with Trimix off, the app suggests switching Trimix on. |
 
 If you've requested trimix, the Best mix shows both numbers (e.g. `16/57` = 16 % O₂, 57 % He, 27 % N₂).
 
@@ -140,7 +141,7 @@ If the density warning is yellow or red and **Limit gas density** is off, toggle
 | PPO₂ | 1.40 |
 | Trimix | off |
 
-Result: **EAN28** (28 % O₂). MOD 40 m. Suitable for relatively narcosis-tolerant dives; consider EAN26 or trimix for less narcosis.
+Result: **EAN28** (28 % O₂). MOD 40 m. The density is about 6.3 g/ℓ, above the 6.2 hard limit, so the app warns you. Switch Trimix on for this depth.
 
 ### Deep tech (75 m)
 
@@ -152,7 +153,7 @@ Result: **EAN28** (28 % O₂). MOD 40 m. Suitable for relatively narcosis-tolera
 | Target EAD | 30 |
 | Limit gas density | on |
 
-Result: **16/58 trimix** (16 % O₂, 58 % He). Density and narcosis both within limits.
+Result: **16/61 trimix** (16 % O₂, 61 % He). Density and narcosis both within limits.
 
 ### CCR diluent for 60 m, SP 1.3
 
@@ -165,7 +166,7 @@ With the default **Fixed 10 %** strategy:
 | Target EAD | 30 |
 | Limit gas density | on |
 
-Result: **10/45** (10 % O₂, 45 % He). Loop at depth: 19 % O₂ / 36 % He / 45 % N₂. Density 4.8 g/ℓ. The 10 % diluent is hypoxic — fine to breathe on the loop, but as open-circuit bailout it is usable only from roughly 6 m down to its MOD, so carry a normoxic travel gas for any OC use in the shallows.
+Result: **10/54** (10 % O₂, 54 % He). Loop at depth: 19 % O₂ / 49 % He / 32 % N₂. Density 5.19 g/ℓ. The 10 % diluent is hypoxic — fine to breathe on the loop, but as open-circuit bailout it is usable only from roughly 8 m down to its MOD, so carry a normoxic travel gas for any OC use in the shallows.
 
 ### Deep CCR with a Target-PPO₂ diluent (100 m)
 
