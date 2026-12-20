@@ -112,7 +112,7 @@ For each gas, the depth where it's breathed and the corresponding density, EAD/P
 
 | Depth | Mix | Density | PPO₂ |
 |---|---|---|---|
-| 75 m | 16/58 | 5.43 g/ℓ (orange) | 1.34 |
+| 75 m | 16/61 | 5.16 g/ℓ | 1.34 |
 
 Density coloring: green/black ≤ 5.2, orange 5.2–6.2, red > 6.2.
 

@@ -52,7 +52,7 @@ A technical dive decompression planner for **open-circuit** and **closed-circuit
 
 ## About the app
 
-AeroPlus Deco is developed by **Magnolia Blossom BV** (Doesburg, The Netherlands) for technical divers who want a clear, fast planner that runs anywhere without installation. The app calculates open-circuit and CCR profiles, tracks oxygen toxicity, supports gradient factor tuning (including the Andy Davis method for OC), and produces shareable plans you can send to a buddy via a single link.
+AeroPlus Deco is developed by **Wilddog Adventures BV** (Doesburg, The Netherlands) for technical divers who want a clear, fast planner that runs anywhere without installation. The app calculates open-circuit and CCR profiles, tracks oxygen toxicity, supports gradient factor tuning (including the Andy Davis method for OC), and produces shareable plans you can send to a buddy via a single link.
 
 The codebase is a single HTML file — no servers, no analytics, no telemetry. Your plans never leave your device unless you share them.
 

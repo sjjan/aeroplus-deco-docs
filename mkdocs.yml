@@ -1,13 +1,13 @@
 site_name: AeroPlus Deco
 site_description: Technical dive decompression planner — documentation and reference
 site_url: https://sjjan.github.io/aeroplus-deco-docs/
-site_author: Magnolia Blossom BV
+site_author: Wilddog Adventures BV
 
 repo_url: https://github.com/sjjan/aeroplus-deco
 repo_name: sjjan/aeroplus-deco
 edit_uri: edit/main/docs/
 
-copyright: Copyright &copy; Magnolia Blossom BV, Doesburg, The Netherlands
+copyright: Copyright &copy; Wilddog Adventures BV, Doesburg, The Netherlands
 
 theme:
   name: material

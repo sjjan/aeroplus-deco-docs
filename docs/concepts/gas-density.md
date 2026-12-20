@@ -24,7 +24,7 @@ The **Gas plan card → Limits table** lists the gas density at the deepest plan
 
 | Depth (m) | Mix | Density (g/ℓ) | PPO₂ |
 |---|---|---|---|
-| 75 | 16/58 | 5.43 (orange) | 1.34 |
+| 75 | 16/61 | 5.16 | 1.34 |
 
 Color coding:
 

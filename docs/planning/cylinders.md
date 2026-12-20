@@ -85,7 +85,7 @@ Tap the trash icon. If a dive segment references this cylinder, the segment is *
 
 | Role | Mix | Size | Fill |
 |---|---|---|---|
-| Bottom | 16/58 (or similar hypoxic trimix) | 2 × 16 ℓ | 270 bar |
+| Bottom | 16/61 (or similar hypoxic trimix) | 2 × 16 ℓ | 270 bar |
 | Travel | 21/35 | 11 ℓ | 232 bar |
 | Deco | 50/0 | 11 ℓ | 232 bar |
 | Deco | 100/0 | 5.5 ℓ | 232 bar |

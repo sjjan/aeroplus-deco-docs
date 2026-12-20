@@ -103,9 +103,9 @@ Network requests are made only:
 
 ## Copyright
 
-AeroPlus Deco © Magnolia Blossom BV, Doesburg, The Netherlands. All rights reserved.
+AeroPlus Deco © Wilddog Adventures BV, Doesburg, The Netherlands. All rights reserved.
 
-Documentation © Magnolia Blossom BV. The source text of this documentation may be reproduced for personal study; redistribution requires permission.
+Documentation © Wilddog Adventures BV. The source text of this documentation may be reproduced for personal study; redistribution requires permission.
 
 The Bühlmann ZHL-16C algorithm is in the public domain (Bühlmann, *Tauchmedizin*). The gradient factor extension is attributed to Erik C. Baker.
 
