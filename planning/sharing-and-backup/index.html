@@ -1987,7 +1987,7 @@
 <p>The link looks like:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>https://sjjan.github.io/aeroplus-deco/#p=eyJ2IjoxLCJuIjoi...
 </code></pre></div>
-<p>The <code>#p=...</code> portion is a base64-encoded copy of the entire plan: cylinders, segments, settings, all of it. When your buddy opens the link, they see a prompt to import the plan; on import, it lands as a new plan in their plans bar — alongside whatever they already had.</p>
+<p>Online, the app makes a <strong>short link</strong> (<code>#s...</code>) and stores the shared plan on our server, so your buddy can open it later. Offline, you get a <strong>long link</strong> (<code>#p...</code>) that holds the whole plan itself: cylinders, segments, settings, all of it. Both work the same way. When your buddy opens the link, they see a prompt to import the plan; on import, it lands as a new plan in their plans bar — alongside whatever they already had.</p>
 <h3 id="whats-in-the-link">What's in the link<a class="headerlink" href="#whats-in-the-link" title="Anchor link to this section">&para;</a></h3>
 <ul>
 <li>Plan name</li>
@@ -2083,10 +2083,11 @@
 </ul>
 <p>If you rely on the app for real dive planning, set up a regular JSON backup routine (e.g., before every trip, after every plan change).</p>
 <h2 id="privacy">Privacy<a class="headerlink" href="#privacy" title="Anchor link to this section">&para;</a></h2>
-<p>No part of AeroPlus Deco transmits your plans, settings, or device information to any server. The only network traffic is when you:</p>
+<p>AeroPlus Deco does not send your plans or settings anywhere unless you share them. The only network traffic is when you:</p>
 <ul>
 <li>Initially load the page (<code>sjjan.github.io</code>)</li>
-<li>Activate or deactivate a license (<code>polar.sh</code> API)</li>
+<li>Activate or deactivate a license (our own license server)</li>
+<li>Create or open a short plan link: the shared plan is then stored on our server so the recipient can open it</li>
 <li>Click a link to an external resource (e.g., the Andy Davis article)</li>
 </ul>
 <p>Plans and personal settings never leave your device unless <em>you</em> explicitly share them.</p>

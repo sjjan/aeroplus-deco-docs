@@ -2024,11 +2024,11 @@
 </ul>
 <p>After the trial expires, the app prompts for a license key. Existing plans remain visible but the calculator is locked until activation.</p>
 <h2 id="purchasing">Purchasing<a class="headerlink" href="#purchasing" title="Anchor link to this section">&para;</a></h2>
-<p>Tap <strong>App menu → License → Purchase</strong>. This opens the <strong>Polar</strong> checkout in a new tab.</p>
-<p>Polar handles payment, EU VAT, and license key delivery. After purchase:</p>
+<p>Tap <strong>App menu → License → Purchase</strong>. This opens the checkout in a new tab.</p>
+<p>Licenses are sold by <strong>Magnolia Blossom BV</strong> (Doesburg, The Netherlands). Payment is processed by <strong>Mollie</strong>; we never see your card or bank details. The price includes VAT. After purchase:</p>
 <ol>
-<li>You receive an <strong>email from Polar</strong> with subject "Your AeroPlus Deco license"</li>
-<li>The email contains your license key (looks like <code>XXXX-XXXX-XXXX-XXXX</code>)</li>
+<li>Your license key is shown on the thank-you page and sent to you by email</li>
+<li>The key looks like <code>XXXX-XXXX-XXXX-XXXX</code>. No email? Check your spam folder, then contact support</li>
 <li>Open the License page in the app and tap <strong>Activate</strong></li>
 <li>Paste your key, tap <strong>Activate</strong></li>
 </ol>
@@ -2056,7 +2056,7 @@ Thank you for supporting AeroPlus Deco.</p>
 </tr>
 <tr>
 <td>Validation</td>
-<td>Online check against Polar's API on activation</td>
+<td>Online check against our license server on activation</td>
 </tr>
 <tr>
 <td>Offline use</td>
@@ -2064,7 +2064,7 @@ Thank you for supporting AeroPlus Deco.</p>
 </tr>
 <tr>
 <td>Re-activation cost</td>
-<td>None — same license key, same Polar account</td>
+<td>None — same license key</td>
 </tr>
 </tbody>
 </table>
@@ -2074,8 +2074,8 @@ Thank you for supporting AeroPlus Deco.</p>
 <li>On the device you want to <strong>remove</strong>: <strong>App menu → License → Remove this device from license</strong></li>
 <li>On the new device: <strong>App menu → License → Activate</strong>, enter the same key</li>
 </ol>
-<p>The deactivation talks to the Polar API to free up the slot, then you can activate the new device.</p>
-<p>If you can't access the old device (lost, sold, broken), contact support — Polar can free up a slot manually:</p>
+<p>Removing the device tells our license server to free up the slot, then you can activate the new device.</p>
+<p>If you can't access the old device (lost, sold, broken), contact support — we can free up a slot manually:</p>
 <ul>
 <li>Email <strong>support@aeroplus-deco.com</strong> with your license key</li>
 <li>Include the rough activation date or proof of purchase</li>
@@ -2087,22 +2087,22 @@ Thank you for supporting AeroPlus Deco.</p>
 <li><strong>No ads, no tracking, no telemetry</strong> — the app stays clean</li>
 <li><strong>Email support</strong> at support@aeroplus-deco.com</li>
 </ul>
-<p>You're explicitly not paying for: data hosting (the app stores nothing on a server), analytics, or any premium tier — there's only one tier.</p>
+<p>You're explicitly not paying for: data hosting (your plans stay on your device), analytics, or any premium tier — there's only one tier.</p>
 <h2 id="refunds">Refunds<a class="headerlink" href="#refunds" title="Anchor link to this section">&para;</a></h2>
-<p>Polar handles refund requests within 14 days of purchase. Email <strong>support@aeroplus-deco.com</strong> if you want to request one.</p>
+<p>See the <a href="https://aeroplus-deco.com/refund.html">Refunds &amp; Withdrawal policy</a> for your rights. To request a refund, email <strong>support@aeroplus-deco.com</strong> from the address you used at purchase.</p>
 <h2 id="privacy-of-activation">Privacy of activation<a class="headerlink" href="#privacy-of-activation" title="Anchor link to this section">&para;</a></h2>
-<p>When you activate or deactivate a license, the only network traffic is to the Polar API (api.polar.sh). The app sends:</p>
+<p>When you activate or deactivate a license, the only network traffic is to our own license server (<code>aeroplus-licensing.aeroplusdeco.workers.dev</code>, hosted at Cloudflare). The app sends:</p>
 <ul>
 <li>Your license key</li>
-<li>A device label (browser-derived; can be customized)</li>
+<li>A device label (the type of device and the date, for example "AeroPlus Deco — iPhone — 2026-12-20")</li>
 <li>The action (activate / deactivate)</li>
 </ul>
-<p>Polar's privacy policy applies to your payment and account data; AeroPlus Deco itself doesn't add or store anything.</p>
+<p>The license server stores your key and the list of activated devices. Our <a href="https://aeroplus-deco.com/privacy.html">Privacy Policy</a> explains how purchase data is handled.</p>
 <h2 id="license-key-issues">License key issues<a class="headerlink" href="#license-key-issues" title="Anchor link to this section">&para;</a></h2>
 <h3 id="license-key-not-found">"License key not found"<a class="headerlink" href="#license-key-not-found" title="Anchor link to this section">&para;</a></h3>
 <ul>
 <li>Double-check the key matches the email exactly (no leading/trailing spaces)</li>
-<li>Confirm you're on the right account if multiple Polar customers</li>
+<li>If you bought more than one license, check that you are using the right key</li>
 </ul>
 <h3 id="all-devices-used">"All devices used"<a class="headerlink" href="#all-devices-used" title="Anchor link to this section">&para;</a></h3>
 <ul>
@@ -2112,7 +2112,7 @@ Thank you for supporting AeroPlus Deco.</p>
 <h3 id="network-error-during-activation">"Network error during activation"<a class="headerlink" href="#network-error-during-activation" title="Anchor link to this section">&para;</a></h3>
 <ul>
 <li>Confirm you have internet access</li>
-<li>The activation requires reaching api.polar.sh; corporate firewalls may block it</li>
+<li>The activation requires reaching <code>aeroplus-licensing.aeroplusdeco.workers.dev</code>; corporate firewalls may block it</li>
 <li>Try from a different network if necessary</li>
 </ul>
 <h3 id="license-expired">"License expired"<a class="headerlink" href="#license-expired" title="Anchor link to this section">&para;</a></h3>
