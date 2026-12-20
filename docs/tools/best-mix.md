@@ -106,11 +106,18 @@ Both give a hypoxic diluent on a deep dive — the difference is *how* the oxyge
 
 ### Hypoxic diluent: fine on the loop, not on open circuit
 
-A diluent under about **16 % O₂** is **hypoxic** — at the surface its PO₂ is below ~0.16 ata. That includes the default 10 % diluent (surface PO₂ ≈ 0.10).
+A diluent is **hypoxic** when its PPO₂ at the surface is below your **Min surface PPO₂** setting. The default is 0.18 ata; some agencies, such as TDI, accept 0.16. The calculator uses your setting for the bailout range, the hypoxic flag and the warning texts:
 
-**On the loop this is normal and safe.** The solenoid holds your setpoint, so the loop PO₂ — what you actually breathe — does not depend on the diluent's oxygen fraction. Deep CCR dives *require* a hypoxic diluent so the loop (and any diluent flush) does not become hyperoxic at depth.
+| Min surface PPO₂ | Hypoxic below | 10 % diluent breathable from | 11 % from | 16 % from |
+|---|---|---|---|---|
+| 0.18 (default) | 18 % O₂ | 8 m | 7 m | 2 m |
+| 0.16 | 16 % O₂ | 6 m | 5 m | surface |
 
-It only matters if you come **off** the loop. Breathed on **open circuit** — a bailout, or a diluent flush in the shallows — a hypoxic diluent is unsafe near the surface: it is breathable only from the depth where its PO₂ reaches ~0.16 ata down to its MOD. The calculator reports that breathable/bailout depth range and flags the diluent as hypoxic, so you can plan a normoxic travel or bailout gas for any open-circuit use in the shallow zone.
+You choose it in **App menu → Settings**. In OC mode the hypoxic-mix warning follows the same setting.
+
+**On the loop this is normal, as long as the loop PO₂ is kept up.** The solenoid, or you on a manual rebreather, holds the setpoint, so the loop PO₂ — what you actually breathe — does not depend on the diluent's oxygen fraction. You do use up the oxygen in the loop, and near the surface it can become hypoxic quickly. Always confirm the loop PO₂ on your display before you breathe from the loop and before you descend. Deep CCR dives *require* a hypoxic diluent so the loop (and any diluent flush) does not become hyperoxic at depth.
+
+The diluent itself matters when you come **off** the loop. Breathed on **open circuit** — a bailout, or a diluent flush in the shallows — a hypoxic diluent is unsafe near the surface: it is breathable only from the depth where its PO₂ reaches your Min surface PPO₂ down to its MOD. The calculator reports that breathable/bailout depth range and flags the diluent as hypoxic, so you can plan a normoxic travel or bailout gas for any open-circuit use in the shallow zone.
 
 ### What's displayed
 
@@ -119,7 +126,24 @@ The result shows the diluent O₂/He (what is actually in the cylinder), plus:
 - **Loop composition at bottom** — the mix actually breathed at the setpoint (e.g. "32 % O₂ / 37 % He / 31 % N₂")
 - **Loop density** at depth
 - **Breathable / bailout range** — the depth band where the diluent is safe as OC bailout (from its shallow hypoxic limit down to its MOD)
-- **Hypoxic-diluent flag** when the diluent O₂ falls below 10 %
+- **Hypoxic-diluent flag** when the diluent is not breathable at the surface with your **Min surface PPO₂** setting
+
+### Before you dive this mix
+
+Under the result, CCR mode shows a short checklist. Only the lines that apply to your mix and depth appear:
+
+| Line | Shown when | What it says |
+|---|---|---|
+| **Drysuit** | The mix contains helium | Do not inflate your drysuit with it: helium conducts heat about six times better than air. Use a separate small cylinder of air or argon. |
+| **Shallow limit** | The diluent is hypoxic at the surface | The depth above which it is not breathable on open circuit. Carry a gas you can breathe at the surface. |
+| **On the loop** | Diluent O₂ below 21 % | Confirm the loop PPO₂ before you breathe from the loop and before you descend. |
+| **Bailout** | Always | Typical open-circuit gases for the depth: a deep or bottom gas, a middle gas for dives deeper than 45 m, 50 % from 21 m and O₂ from 6 m. The switch depths are shallower if your max deco PPO₂ requires it. |
+| **Scooter (DPV)** | Always | Plan gas and decompression for a scooter failure at the farthest point. |
+
+Plan the bailout volume for losing the loop at the end of the bottom time, at a stressed breathing rate and including all decompression. The checklist does not calculate this: run the dive plan with your bailout cylinders to check that they are enough. See [Bailout planning](../ccr/bailout-planning.md).
+
+!!! warning
+    This is a checklist, not a dive plan. Follow your training and your team plan.
 
 ## Reading the warnings
 
@@ -166,7 +190,7 @@ With the default **Fixed 10 %** strategy:
 | Target EAD | 30 |
 | Limit gas density | on |
 
-Result: **10/54** (10 % O₂, 54 % He). Loop at depth: 19 % O₂ / 49 % He / 32 % N₂. Density 5.19 g/ℓ. The 10 % diluent is hypoxic — fine to breathe on the loop, but as open-circuit bailout it is usable only from roughly 8 m down to its MOD, so carry a normoxic travel gas for any OC use in the shallows.
+Result: **10/54** (10 % O₂, 54 % He). Loop at depth: 19 % O₂ / 49 % He / 32 % N₂. Density 5.19 g/ℓ. The 10 % diluent is hypoxic — fine to breathe on the loop, but as open-circuit bailout it is usable only from roughly 8 m (with Min surface PPO₂ at 0.18) down to its MOD, so carry a normoxic travel gas for any OC use in the shallows.
 
 ### Deep CCR with a Target-PPO₂ diluent (100 m)
 

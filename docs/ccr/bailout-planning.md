@@ -156,7 +156,7 @@ In CCR mode the bailout content has its own card (titled **Bailout**), below the
 | **Max deco PPO₂** | The depth at which each richer gas becomes usable |
 | **Max working PPO₂** | The warning limit for the gas you breathe first, at depth |
 | **Ascent speed** | Rate between stops |
-| **Min surface PPO₂** | The hypoxic floor used for the surface-breathability check |
+| **Min surface PPO₂** | The hypoxic floor (0.18 or 0.16) used for the surface-breathability check, and for the bailout range in [Best mix](../tools/best-mix.md) |
 
 ## Caveats and limitations
 
