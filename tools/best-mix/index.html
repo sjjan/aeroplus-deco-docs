@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -55,7 +55,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1600,6 +1600,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#before-you-dive-this-mix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you dive this mix
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1983,6 +1994,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#before-you-dive-this-mix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Before you dive this mix
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -2219,17 +2241,88 @@
 <p>Want one do-everything diluent that also serves as deep bailout? Keep <strong>Fixed 10 %</strong>. Prefer to tune diluent to each dive — and like a flush to read back a known loop PO₂? Use <strong>Target diluent PPO₂</strong>.</p>
 </div>
 <h3 id="hypoxic-diluent-fine-on-the-loop-not-on-open-circuit">Hypoxic diluent: fine on the loop, not on open circuit<a class="headerlink" href="#hypoxic-diluent-fine-on-the-loop-not-on-open-circuit" title="Anchor link to this section">&para;</a></h3>
-<p>A diluent under about <strong>16 % O₂</strong> is <strong>hypoxic</strong> — at the surface its PO₂ is below ~0.16 ata. That includes the default 10 % diluent (surface PO₂ ≈ 0.10).</p>
-<p><strong>On the loop this is normal and safe.</strong> The solenoid holds your setpoint, so the loop PO₂ — what you actually breathe — does not depend on the diluent's oxygen fraction. Deep CCR dives <em>require</em> a hypoxic diluent so the loop (and any diluent flush) does not become hyperoxic at depth.</p>
-<p>It only matters if you come <strong>off</strong> the loop. Breathed on <strong>open circuit</strong> — a bailout, or a diluent flush in the shallows — a hypoxic diluent is unsafe near the surface: it is breathable only from the depth where its PO₂ reaches ~0.16 ata down to its MOD. The calculator reports that breathable/bailout depth range and flags the diluent as hypoxic, so you can plan a normoxic travel or bailout gas for any open-circuit use in the shallow zone.</p>
+<p>A diluent is <strong>hypoxic</strong> when its PPO₂ at the surface is below your <strong>Min surface PPO₂</strong> setting. The default is 0.18 ata; some agencies, such as TDI, accept 0.16. The calculator uses your setting for the bailout range, the hypoxic flag and the warning texts:</p>
+<table>
+<thead>
+<tr>
+<th>Min surface PPO₂</th>
+<th>Hypoxic below</th>
+<th>10 % diluent breathable from</th>
+<th>11 % from</th>
+<th>16 % from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.18 (default)</td>
+<td>18 % O₂</td>
+<td>8 m</td>
+<td>7 m</td>
+<td>2 m</td>
+</tr>
+<tr>
+<td>0.16</td>
+<td>16 % O₂</td>
+<td>6 m</td>
+<td>5 m</td>
+<td>surface</td>
+</tr>
+</tbody>
+</table>
+<p>You choose it in <strong>App menu → Settings</strong>. In OC mode the hypoxic-mix warning follows the same setting.</p>
+<p><strong>On the loop this is normal, as long as the loop PO₂ is kept up.</strong> The solenoid, or you on a manual rebreather, holds the setpoint, so the loop PO₂ — what you actually breathe — does not depend on the diluent's oxygen fraction. You do use up the oxygen in the loop, and near the surface it can become hypoxic quickly. Always confirm the loop PO₂ on your display before you breathe from the loop and before you descend. Deep CCR dives <em>require</em> a hypoxic diluent so the loop (and any diluent flush) does not become hyperoxic at depth.</p>
+<p>The diluent itself matters when you come <strong>off</strong> the loop. Breathed on <strong>open circuit</strong> — a bailout, or a diluent flush in the shallows — a hypoxic diluent is unsafe near the surface: it is breathable only from the depth where its PO₂ reaches your Min surface PPO₂ down to its MOD. The calculator reports that breathable/bailout depth range and flags the diluent as hypoxic, so you can plan a normoxic travel or bailout gas for any open-circuit use in the shallow zone.</p>
 <h3 id="whats-displayed">What's displayed<a class="headerlink" href="#whats-displayed" title="Anchor link to this section">&para;</a></h3>
 <p>The result shows the diluent O₂/He (what is actually in the cylinder), plus:</p>
 <ul>
 <li><strong>Loop composition at bottom</strong> — the mix actually breathed at the setpoint (e.g. "32 % O₂ / 37 % He / 31 % N₂")</li>
 <li><strong>Loop density</strong> at depth</li>
 <li><strong>Breathable / bailout range</strong> — the depth band where the diluent is safe as OC bailout (from its shallow hypoxic limit down to its MOD)</li>
-<li><strong>Hypoxic-diluent flag</strong> when the diluent O₂ falls below 10 %</li>
+<li><strong>Hypoxic-diluent flag</strong> when the diluent is not breathable at the surface with your <strong>Min surface PPO₂</strong> setting</li>
 </ul>
+<h3 id="before-you-dive-this-mix">Before you dive this mix<a class="headerlink" href="#before-you-dive-this-mix" title="Anchor link to this section">&para;</a></h3>
+<p>Under the result, CCR mode shows a short checklist. Only the lines that apply to your mix and depth appear:</p>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Shown when</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Drysuit</strong></td>
+<td>The mix contains helium</td>
+<td>Do not inflate your drysuit with it: helium conducts heat about six times better than air. Use a separate small cylinder of air or argon.</td>
+</tr>
+<tr>
+<td><strong>Shallow limit</strong></td>
+<td>The diluent is hypoxic at the surface</td>
+<td>The depth above which it is not breathable on open circuit. Carry a gas you can breathe at the surface.</td>
+</tr>
+<tr>
+<td><strong>On the loop</strong></td>
+<td>Diluent O₂ below 21 %</td>
+<td>Confirm the loop PPO₂ before you breathe from the loop and before you descend.</td>
+</tr>
+<tr>
+<td><strong>Bailout</strong></td>
+<td>Always</td>
+<td>Typical open-circuit gases for the depth: a deep or bottom gas, a middle gas for dives deeper than 45 m, 50 % from 21 m and O₂ from 6 m. The switch depths are shallower if your max deco PPO₂ requires it.</td>
+</tr>
+<tr>
+<td><strong>Scooter (DPV)</strong></td>
+<td>Always</td>
+<td>Plan gas and decompression for a scooter failure at the farthest point.</td>
+</tr>
+</tbody>
+</table>
+<p>Plan the bailout volume for losing the loop at the end of the bottom time, at a stressed breathing rate and including all decompression. The checklist does not calculate this: run the dive plan with your bailout cylinders to check that they are enough. See <a href="../../ccr/bailout-planning/">Bailout planning</a>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This is a checklist, not a dive plan. Follow your training and your team plan.</p>
+</div>
 <h2 id="reading-the-warnings">Reading the warnings<a class="headerlink" href="#reading-the-warnings" title="Anchor link to this section">&para;</a></h2>
 <p>Below the result, depth-specific information appears:</p>
 <ul>
@@ -2323,7 +2416,7 @@
 </tr>
 </tbody>
 </table>
-<p>Result: <strong>10/54</strong> (10 % O₂, 54 % He). Loop at depth: 19 % O₂ / 49 % He / 32 % N₂. Density 5.19 g/ℓ. The 10 % diluent is hypoxic — fine to breathe on the loop, but as open-circuit bailout it is usable only from roughly 8 m down to its MOD, so carry a normoxic travel gas for any OC use in the shallows.</p>
+<p>Result: <strong>10/54</strong> (10 % O₂, 54 % He). Loop at depth: 19 % O₂ / 49 % He / 32 % N₂. Density 5.19 g/ℓ. The 10 % diluent is hypoxic — fine to breathe on the loop, but as open-circuit bailout it is usable only from roughly 8 m (with Min surface PPO₂ at 0.18) down to its MOD, so carry a normoxic travel gas for any OC use in the shallows.</p>
 <h3 id="deep-ccr-with-a-target-ppo2-diluent-100-m">Deep CCR with a Target-PPO₂ diluent (100 m)<a class="headerlink" href="#deep-ccr-with-a-target-ppo2-diluent-100-m" title="Anchor link to this section">&para;</a></h3>
 <p>With <strong>Diluent O₂ from target PPO₂</strong> turned on and a 1.0 ata target:</p>
 <table>
@@ -2439,10 +2532,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>
