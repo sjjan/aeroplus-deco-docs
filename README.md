@@ -16,7 +16,7 @@ Then open <http://127.0.0.1:8000>.
 ```
 mkdocs.yml                  # site configuration
 requirements.txt            # python dependencies (mkdocs-material)
-.github/workflows/docs.yml  # GitHub Action: builds and publishes on push to main
+.github/workflows/docs.yml  # GitHub Action: manual start only, not used for publishing
 docs/                       # markdown sources
 ├── index.md
 ├── getting-started.md
@@ -32,7 +32,14 @@ docs/                       # markdown sources
 
 ## Deployment
 
-The GitHub Action runs `mkdocs gh-deploy` on every push to `main` that touches docs files. This builds the site and force-pushes it to the `gh-pages` branch.
+Publish directly; do not rely on the GitHub Action (it starts only by hand). After pushing to `main`:
+
+```bash
+git fetch origin gh-pages && git branch -f gh-pages origin/gh-pages
+mkdocs gh-deploy --clean
+```
+
+This builds the site and pushes it to the `gh-pages` branch, which GitHub Pages serves.
 
 ### Picking a hosting URL
 

@@ -1,14 +1,7 @@
 name: Deploy docs to GitHub Pages
 
+# Manual start only. The docs are published directly with `mkdocs gh-deploy`, see README.
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'docs/**'
-      - 'mkdocs.yml'
-      - 'requirements.txt'
-      - '.github/workflows/docs.yml'
   workflow_dispatch:
 
 permissions:
