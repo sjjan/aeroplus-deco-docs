@@ -118,7 +118,7 @@ The **Topping Up** tab answers the forward question: given what's in the cylinde
 - **Start pressure** and **Start O₂ / He** — what's in the cylinder right now.
 - **Top-up O₂ / He** — the gas you'll add. Free entry, so hypoxic trimix top-ups (e.g. 7/70) are fine.
 - **Finish pressure** — the pressure you'll fill to.
-- **Result** — the final O₂ / He / N₂. If the resulting O₂ is below 18 % the figure turns **red**, flagging a hypoxic mix that is not breathable at the surface.
+- **Result** — the final O₂ / He / N₂. If the resulting O₂ is below the limit from your **Min surface PPO₂** setting (18 % by default, or 16 %), the figure turns **red**, flagging a hypoxic mix that is not breathable at the surface.
 
 ### How it works
 

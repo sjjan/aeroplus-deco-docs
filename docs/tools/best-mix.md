@@ -113,7 +113,7 @@ A diluent is **hypoxic** when its PPO₂ at the surface is below your **Min surf
 | 0.18 (default) | 18 % O₂ | 8 m | 7 m | 2 m |
 | 0.16 | 16 % O₂ | 6 m | 5 m | surface |
 
-You choose it in **App menu → Settings**. In OC mode the hypoxic-mix warning follows the same setting.
+You choose it in **App menu → Settings**. 0.16 is the lowest the app accepts: anything under 16 % O₂ is always treated as hypoxic at the surface. In OC mode the hypoxic-mix warning follows the same setting.
 
 **On the loop this is normal, as long as the loop PO₂ is kept up.** The solenoid, or you on a manual rebreather, holds the setpoint, so the loop PO₂ — what you actually breathe — does not depend on the diluent's oxygen fraction. You do use up the oxygen in the loop, and near the surface it can become hypoxic quickly. Always confirm the loop PO₂ on your display before you breathe from the loop and before you descend. Deep CCR dives *require* a hypoxic diluent so the loop (and any diluent flush) does not become hyperoxic at depth.
 
