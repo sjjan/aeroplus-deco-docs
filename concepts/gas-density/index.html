@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1953,7 +1953,7 @@
 <tr>
 <td><strong>≤ 5.2 g/ℓ</strong></td>
 <td>Recommended ceiling</td>
-<td>Mitchell &amp; Anthony, 2018</td>
+<td>Anthony &amp; Mitchell, 2016</td>
 </tr>
 <tr>
 <td><strong>6.2 g/ℓ</strong></td>
@@ -1977,7 +1977,7 @@
 <tr>
 <td>75</td>
 <td>16/58</td>
-<td>5.14</td>
+<td>5.43 (orange)</td>
 <td>1.34</td>
 </tr>
 </tbody>
@@ -1991,7 +1991,7 @@
 <p>The same density value also appears as a warning in the <strong>Critical warnings</strong> banner at the top of the plan when it exceeds either threshold.</p>
 <div class="admonition note">
 <p class="admonition-title">Reference temperature</p>
-<p>Densities in the app are computed at <strong>15 °C</strong> (a typical cold-water reference). Warm-water densities are slightly lower — the values reported are conservative.</p>
+<p>Densities in the app are computed from gas densities at <strong>0 °C and 1 atm</strong> (O₂ 1.429, N₂ 1.251, He 0.1785 g/ℓ), multiplied by the absolute pressure at depth. The 5.2 and 6.2 g/ℓ limits use the same reference, so the numbers can be compared directly. Versions before v2026-12-20a used 15 °C, which showed densities about 5 % too low.</p>
 </div>
 <h2 id="managing-density-with-helium">Managing density with helium<a class="headerlink" href="#managing-density-with-helium" title="Anchor link to this section">&para;</a></h2>
 <p>Helium is much less dense than nitrogen, so swapping nitrogen for helium reduces gas density at depth. This is <em>why</em> trimix exists — narcosis management is one reason, but density management is the other half.</p>
@@ -2007,16 +2007,16 @@
 <p>Same logic applies for <strong>Best diluent</strong> in CCR mode — the loop density is computed at the bottom setpoint and used as one of the constraints.</p>
 <h2 id="density-vs-mod">Density vs MOD<a class="headerlink" href="#density-vs-mod" title="Anchor link to this section">&para;</a></h2>
 <p>A common confusion: a gas can have an acceptable PPO₂ at depth (so its MOD is fine) and <em>still</em> be too dense. PPO₂ and density are separate constraints. Check both.</p>
-<p>For example: EAN32 at 40 m has PPO₂ = 1.34 (fine) but density ~5.0 g/ℓ (also fine, just). At 45 m, density rises to 5.5 g/ℓ — already over guideline — even though the PPO₂ is still under 1.6. The MOD doesn't catch that.</p>
+<p>For example: EAN28 at 40 m has a PPO₂ of about 1.4 (fine), but its density is about 6.3 g/ℓ — over the 6.2 hard limit. The MOD doesn't catch that.</p>
 <h2 id="practical-implications">Practical implications<a class="headerlink" href="#practical-implications" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li><strong>Use trimix earlier</strong> than narcosis alone would dictate. By 40 m on air you're at 5+ g/ℓ density even though the EAD is shallow.</li>
+<li><strong>Use trimix earlier</strong> than narcosis alone would dictate. Air passes 5.2 g/ℓ at about 31 m and 6.2 g/ℓ at about 39 m.</li>
 <li><strong>Density-check every bottom mix</strong> before going deeper than planned.</li>
 <li><strong>CCR loop density</strong> is calculated for the loop gas composition at depth, not raw diluent. The loop tends to have less helium than the diluent at high setpoint (because the setpoint is more O₂), so loop density can be higher than diluent density.</li>
 </ul>
 <h2 id="further-reading">Further reading<a class="headerlink" href="#further-reading" title="Anchor link to this section">&para;</a></h2>
 <ul>
-<li>Mitchell, S. J., &amp; Anthony, G. (2018). <em>Recommendations for rescue of a submerged unresponsive compressed-gas diver.</em> (Includes the 5.2 / 6.2 g/ℓ recommendations.)</li>
+<li>Anthony, G., &amp; Mitchell, S. J. (2016). <em>Respiratory Physiology of Rebreather Diving.</em> (Source of the 5.2 / 6.2 g/ℓ recommendations.)</li>
 <li>GUE — <em>Why we use helium and where we use it.</em></li>
 </ul>
 

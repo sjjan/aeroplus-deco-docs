@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -55,7 +55,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2064,7 +2064,7 @@
 </tr>
 <tr>
 <td><strong>Gas density</strong></td>
-<td>At the target depth (15 °C reference)</td>
+<td>At the target depth (0 °C, 1 atm reference)</td>
 <td>Yellow ≥ 5.2 g/ℓ, red ≥ 6.2 g/ℓ</td>
 </tr>
 </tbody>
@@ -2089,10 +2089,9 @@
 </code></pre></div>
 <p>The air depth that produces the same gas density. Useful for density-conscious planning: if your mix's EADD is 50 m, it's as dense as air at 50 m, regardless of its narcotic equivalent.</p>
 <h3 id="gas-density">Gas density<a class="headerlink" href="#gas-density" title="Anchor link to this section">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>density = (mix_MW ÷ 22.4) × (Pabs ÷ 1.01325)
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>where mix_MW = 32 × fO₂ + 4 × fHe + 28 × fN₂
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>density = (1.429 × fO₂ + 0.1785 × fHe + 1.251 × fN₂) × (Pabs ÷ 1.01325)
 </code></pre></div>
-<p>The mass per litre of the mix at the target depth, computed at 15 °C reference.</p>
+<p>The mass per litre of the mix at the target depth, computed from gas densities at 0 °C and 1 atm, the same reference as the 5.2 / 6.2 g/ℓ limits.</p>
 <h2 id="worked-example">Worked example<a class="headerlink" href="#worked-example" title="Anchor link to this section">&para;</a></h2>
 <p>Mix: <strong>16/58 trimix</strong> at <strong>75 m</strong>, PPO₂ limit 1.40</p>
 <table>
@@ -2113,28 +2112,28 @@
 </tr>
 <tr>
 <td>EAD</td>
-<td>13 m ((1−0.16−0.58) × 8.5 − 10)</td>
+<td>18 m ((1−0.16−0.58) ÷ 0.79 × 85 − 10)</td>
 </tr>
 <tr>
 <td>END</td>
-<td>26 m ((1−0.58) × 8.5 − 10)</td>
+<td>26 m ((1−0.58) × 85 − 10)</td>
 </tr>
 <tr>
 <td>EADD</td>
-<td>~50 m</td>
+<td>33 m</td>
 </tr>
 <tr>
 <td>Gas density</td>
-<td>5.06 g/ℓ</td>
+<td>5.52 g/ℓ</td>
 </tr>
 </tbody>
 </table>
 <p>Reading this:</p>
 <ul>
 <li>MOD 77 m at 1.4 → fine, you're at 75 m so well within</li>
-<li>EAD 13 m → minimal narcosis (vs air at 13 m), excellent</li>
+<li>EAD 18 m → minimal narcosis (like air at 18 m), excellent</li>
 <li>END 26 m → if you follow GUE method, still acceptable</li>
-<li>Density 5.06 g/ℓ → green (just under 5.2 guideline)</li>
+<li>Density 5.52 g/ℓ → yellow (above the 5.2 guideline, below the 6.2 limit); a little more helium would fix it</li>
 </ul>
 <h2 id="practical-use">Practical use<a class="headerlink" href="#practical-use" title="Anchor link to this section">&para;</a></h2>
 <ul>
