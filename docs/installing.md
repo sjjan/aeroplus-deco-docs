@@ -70,13 +70,13 @@ Once installed:
 - ✅ Calculate dive plans
 - ✅ Save and load plans (in localStorage)
 - ✅ All calculators (Best mix, MOD/END, gas blending)
-- ✅ Share links (they're just text — generation works offline)
+- ✅ Share links (they're just text — offline you get a long link instead of a short one)
 - ✅ Print / Save as PDF
 - ✅ Import from JSON or pasted link
 
 What requires network:
 
-- ❌ License activation/deactivation (Polar API)
+- ❌ License activation/deactivation (our license server)
 - ❌ Opening external references (e.g. the Andy Davis article link)
 - ❌ Updating the app to a new version
 

@@ -21,7 +21,8 @@ ZHL-16C-GF is the most validated, most reviewed, and most widely understood tech
 **No.** No analytics, no tracking, no telemetry. The only network traffic is:
 
 - Loading the app (sjjan.github.io)
-- License activation/deactivation (Polar API)
+- License activation/deactivation (our own license server)
+- Creating or opening a short plan link, if you choose to share a plan
 - Clicking external links you initiate
 
 Your plans, settings, and license details stay in your browser's localStorage.

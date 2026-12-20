@@ -17,7 +17,7 @@ The link looks like:
 https://sjjan.github.io/aeroplus-deco/#p=eyJ2IjoxLCJuIjoi...
 ```
 
-The `#p=...` portion is a base64-encoded copy of the entire plan: cylinders, segments, settings, all of it. When your buddy opens the link, they see a prompt to import the plan; on import, it lands as a new plan in their plans bar — alongside whatever they already had.
+Online, the app makes a **short link** (`#s...`) and stores the shared plan on our server, so your buddy can open it later. Offline, you get a **long link** (`#p...`) that holds the whole plan itself: cylinders, segments, settings, all of it. Both work the same way. When your buddy opens the link, they see a prompt to import the plan; on import, it lands as a new plan in their plans bar — alongside whatever they already had.
 
 ### What's in the link
 
@@ -127,10 +127,11 @@ If you rely on the app for real dive planning, set up a regular JSON backup rout
 
 ## Privacy
 
-No part of AeroPlus Deco transmits your plans, settings, or device information to any server. The only network traffic is when you:
+AeroPlus Deco does not send your plans or settings anywhere unless you share them. The only network traffic is when you:
 
 - Initially load the page (`sjjan.github.io`)
-- Activate or deactivate a license (`polar.sh` API)
+- Activate or deactivate a license (our own license server)
+- Create or open a short plan link: the shared plan is then stored on our server so the recipient can open it
 - Click a link to an external resource (e.g., the Andy Davis article)
 
 Plans and personal settings never leave your device unless *you* explicitly share them.

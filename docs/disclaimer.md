@@ -98,7 +98,8 @@ AeroPlus Deco does not collect personal data, analytics, or telemetry. Your plan
 Network requests are made only:
 
 - To load the app initially (sjjan.github.io)
-- To activate or deactivate a license (api.polar.sh)
+- To activate or deactivate a license (our license server, `aeroplus-licensing.aeroplusdeco.workers.dev`)
+- To create or open a short plan link, if you choose to share a plan (same server)
 - When you click external links (e.g. references in the About page)
 
 ## Copyright
