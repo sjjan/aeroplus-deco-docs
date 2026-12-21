@@ -1934,7 +1934,8 @@
 <li><strong>Unused cylinders</strong> — gas the ascent never uses, so you could leave it behind.</li>
 <li><strong>Oversized cylinders</strong> — see <a href="#a-smaller-cylinder">smaller cylinder</a> below.</li>
 <li><strong>Nearly empty cylinders</strong> — a gas that uses more than 90 % of what you carry. If another selected gas can take over, the optimizer names it and shows how much is left: <em>"50/0 uses 90% of what you carry. If it runs low, you can go back to 22/10, which has 2007 ℓ left. Stops on it take longer."</em> If no other gas can, it says there is little margin.</li>
-<li><strong>Gas switches</strong> — where helium would keep the switch inside the rule of fifths.</li>
+<li><strong>Bailing out from the loop</strong> — whether the first switch, from the loop to your deepest bailout gas, raises inspired nitrogen by 0.5 ata or more and goes over the rule of fifths. If so, it names a mix with enough helium. See <a href="../../concepts/icd-and-hpns/">ICD</a>.</li>
+<li><strong>Gas switches</strong> — where helium would keep the switches between bailout gases inside the rule of fifths.</li>
 </ul>
 <h3 id="a-smaller-cylinder">A smaller cylinder<a class="headerlink" href="#a-smaller-cylinder" title="Anchor link to this section">&para;</a></h3>
 <p>If a gas uses less than 40 % of what you carry, the optimizer may suggest less of it:</p>
@@ -1959,7 +1960,7 @@
 <li>It adds 10 % to the gas needed.</li>
 <li>The deepest gas stays within your <strong>max working PPO₂</strong>, the others within your <strong>max deco PPO₂</strong>.</li>
 <li>Every gas gets enough helium to stay at or below 5.2 g/ℓ.</li>
-<li>Extra helium keeps each switch inside the rule of fifths. If no set works that way, it tries again without this rule and says so.</li>
+<li>Extra helium keeps each switch between gases inside the rule of fifths. The switch from the loop gets extra helium too if it raises inspired nitrogen by 0.5 ata or more. If no set works that way, it tries again without this rule and says so.</li>
 </ul>
 <p>If the set needs more than four cylinders, the app adds that this is more than one diver carries and calls for staged or team bailout.</p>
 <p>In <strong>group</strong> bailout mode, the optimizer shows what happens if one diver uses the whole listed set. It does not check whether the gas is enough for the team.</p>
