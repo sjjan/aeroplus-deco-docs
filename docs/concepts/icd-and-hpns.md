@@ -41,9 +41,13 @@ That last condition is the important one: it scales the trigger by depth automat
 
 The note names the switch and the computed nitrogen jump, e.g. *"switching from 10/70 to 21/35 at 45 m raises inspired N₂ by about 1.33 ata… consider a smaller nitrogen step or a shallower switch."*
 
-**Scope:** this note is **open-circuit only**. On the loop there is no abrupt breathing-gas swap to counter-diffuse.
+**Scope:** this note is **open-circuit only**. While you stay on the loop there is no abrupt breathing-gas swap to counter-diffuse. Bailing out is such a swap, and the Plan optimizer checks it.
 
-The [Plan optimizer](../planning/plan-optimizer.md) looks at switches as well, including **CCR bailout** switches. It uses the **rule of fifths**: the rise in nitrogen should be no more than one fifth of the drop in helium. If a switch exceeds that, it suggests how much helium to add. This is stricter than the note, so you may see a suggestion without a note. The extra helium has a price: in the Bühlmann model it usually makes the ascent longer.
+The [Plan optimizer](../planning/plan-optimizer.md) looks at switches as well, including **CCR bailout** switches. It uses the **rule of fifths**: the rise in nitrogen should be no more than one fifth of the drop in helium. If a switch exceeds that, it suggests how much helium to add. This is stricter than the note, so you may see a suggestion without a note.
+
+On CCR it also checks the **first** switch, from the loop to the gas you bail out to. That is usually the deepest switch of the dive. It compares the loop gas at your bottom setpoint with that bailout gas, at the depth where you bail out. The suggestion appears when helium drops, inspired nitrogen rises by **0.5 ata or more**, and the rise is over the rule of fifths. Smaller rises are left out, because even a bailout gas close to your diluent causes one at depth. In a multi-level plan it shows the largest jump.
+
+The extra helium has a price: in the Bühlmann model it usually makes the ascent longer.
 
 ### Practical guidance
 

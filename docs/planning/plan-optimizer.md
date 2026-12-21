@@ -34,7 +34,8 @@ It never changes anything. If a suggestion makes sense for your dive, change the
 - **Unused cylinders** — gas the ascent never uses, so you could leave it behind.
 - **Oversized cylinders** — see [smaller cylinder](#a-smaller-cylinder) below.
 - **Nearly empty cylinders** — a gas that uses more than 90 % of what you carry. If another selected gas can take over, the optimizer names it and shows how much is left: *"50/0 uses 90% of what you carry. If it runs low, you can go back to 22/10, which has 2007 ℓ left. Stops on it take longer."* If no other gas can, it says there is little margin.
-- **Gas switches** — where helium would keep the switch inside the rule of fifths.
+- **Bailing out from the loop** — whether the first switch, from the loop to your deepest bailout gas, raises inspired nitrogen by 0.5 ata or more and goes over the rule of fifths. If so, it names a mix with enough helium. See [ICD](../concepts/icd-and-hpns.md).
+- **Gas switches** — where helium would keep the switches between bailout gases inside the rule of fifths.
 
 ### A smaller cylinder
 
@@ -63,7 +64,7 @@ How it gets there:
 - It adds 10 % to the gas needed.
 - The deepest gas stays within your **max working PPO₂**, the others within your **max deco PPO₂**.
 - Every gas gets enough helium to stay at or below 5.2 g/ℓ.
-- Extra helium keeps each switch inside the rule of fifths. If no set works that way, it tries again without this rule and says so.
+- Extra helium keeps each switch between gases inside the rule of fifths. The switch from the loop gets extra helium too if it raises inspired nitrogen by 0.5 ata or more. If no set works that way, it tries again without this rule and says so.
 
 If the set needs more than four cylinders, the app adds that this is more than one diver carries and calls for staged or team bailout.
 
