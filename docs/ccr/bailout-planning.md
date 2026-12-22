@@ -24,7 +24,9 @@ A common minimal-bailout setup (Halcyon Symbios and similar) is to breathe the *
 
 > ☑ **Diluent doubles as OC bailout**
 
-You find it in the **Closed Circuit Setup** card, under *Bailout planning*, just below the Independent and Group buttons. It is off by default and saved for each plan.
+You find it in the **Closed Circuit Setup** card, under *Bailout planning*, just below the Independent and Group buttons. It is off by default and saved for each plan. A new plan takes over the tick and the diluent reserve from the plan you had open, so a chest-mount diver sets it once. Changing it afterwards affects only the plan you are in.
+
+A new plan also copies the cylinder pressures. If you don't refill between dives, enter the actual pressure for the next dive; otherwise the app counts bailout gas you no longer have.
 
 | Your unit | Setting |
 |---|---|
