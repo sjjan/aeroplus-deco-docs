@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -33,10 +33,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -55,7 +55,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1585,6 +1585,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#deco-mod" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deco MOD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#ead-equivalent-air-depth-n2-only" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1890,6 +1901,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#deco-mod" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deco MOD
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#ead-equivalent-air-depth-n2-only" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2043,6 +2065,11 @@
 <td>Red if &lt; target depth, neutral otherwise</td>
 </tr>
 <tr>
+<td><strong>Deco MOD</strong></td>
+<td>Deepest deco stop where the mix stays within your max deco PPO₂ (default 1.60)</td>
+<td>Informational</td>
+</tr>
+<tr>
 <td><strong>PPO₂ at depth</strong></td>
 <td>The actual PPO₂ this mix delivers at the target depth</td>
 <td>Yellow &gt; limit, red &gt; 1.6</td>
@@ -2074,7 +2101,42 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>MOD = (PPO₂_limit ÷ fO₂ − 1) × 10
 </code></pre></div>
 <p>At MOD, the PPO₂ exactly equals the configured limit. Going deeper exceeds it.</p>
-<p>For 21 % O₂ at PPO₂ 1.4: MOD = (1.4 / 0.21 − 1) × 10 ≈ 57 m.</p>
+<p>For 21 % O₂ at PPO₂ 1.4: MOD = (1.4 / 0.21 − 1) × 10 ≈ 57 m, rounded down to 56 m.</p>
+<h3 id="deco-mod">Deco MOD<a class="headerlink" href="#deco-mod" title="Anchor link to this section">&para;</a></h3>
+<p>The MOD at your <strong>max deco PPO₂</strong>, rounded down to the 3 m stop grid (10 ft in imperial), because you switch to a deco gas at a stop.</p>
+<p>For 50 % O₂ at PPO₂ 1.6 the exact MOD is (1.6 / 0.50 − 1) × 10 = 22 m. The deepest stop within that is <strong>21 m</strong>, where the PPO₂ is 1.55.</p>
+<table>
+<thead>
+<tr>
+<th>Mix</th>
+<th>MOD at 1.4</th>
+<th>Deco MOD at 1.6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>32 %</td>
+<td>33 m</td>
+<td>39 m</td>
+</tr>
+<tr>
+<td>50 %</td>
+<td>18 m</td>
+<td>21 m</td>
+</tr>
+<tr>
+<td>80 %</td>
+<td>7 m</td>
+<td>9 m</td>
+</tr>
+<tr>
+<td>100 %</td>
+<td>4 m</td>
+<td>6 m</td>
+</tr>
+</tbody>
+</table>
+<p>If you set the calculator's PPO₂ limit to your max deco PPO₂ or higher, the MOD line is rounded to the stop grid too. The plan notes, bailout cylinder list, exports and prints also show the Deco MOD for bailout gases. A diluent used as open-circuit bailout is shown at the working PPO₂ limit instead, because bailing out at depth means exertion.</p>
 <h3 id="ead-equivalent-air-depth-n2-only">EAD (Equivalent Air Depth — N₂ only)<a class="headerlink" href="#ead-equivalent-air-depth-n2-only" title="Anchor link to this section">&para;</a></h3>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>EAD = (fN₂ × (depth + 10)) / 0.79 − 10
 </code></pre></div>
@@ -2105,6 +2167,10 @@
 <tr>
 <td>MOD</td>
 <td>77 m (1.4 / 0.16 − 1) × 10</td>
+</tr>
+<tr>
+<td>Deco MOD</td>
+<td>90 m (1.6 / 0.16 − 1) × 10</td>
 </tr>
 <tr>
 <td>PPO₂ at depth</td>
@@ -2229,10 +2295,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.tracking", "navigation.indexes", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.action.edit", "content.tabs.link", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
