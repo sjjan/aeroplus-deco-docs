@@ -20,6 +20,7 @@ The **Mix** display shows the combined `O₂/He` notation for clarity.
 | Result | Meaning | Color logic |
 |---|---|---|
 | **MOD** | Max operating depth at the configured PPO₂ limit | Red if < target depth, neutral otherwise |
+| **Deco MOD** | Deepest deco stop where the mix stays within your max deco PPO₂ (default 1.60) | Informational |
 | **PPO₂ at depth** | The actual PPO₂ this mix delivers at the target depth | Yellow > limit, red > 1.6 |
 | **EAD** | Equivalent Air Depth — N₂ narcotic only, He treated as inert (most agencies' planning standard) | Yellow > 40 m |
 | **END** | Equivalent Narcotic Depth — N₂ + O₂ both narcotic (GUE method) | Yellow > 40 m |
@@ -36,7 +37,22 @@ MOD = (PPO₂_limit ÷ fO₂ − 1) × 10
 
 At MOD, the PPO₂ exactly equals the configured limit. Going deeper exceeds it.
 
-For 21 % O₂ at PPO₂ 1.4: MOD = (1.4 / 0.21 − 1) × 10 ≈ 57 m.
+For 21 % O₂ at PPO₂ 1.4: MOD = (1.4 / 0.21 − 1) × 10 ≈ 57 m, rounded down to 56 m.
+
+### Deco MOD
+
+The MOD at your **max deco PPO₂**, rounded down to the 3 m stop grid (10 ft in imperial), because you switch to a deco gas at a stop.
+
+For 50 % O₂ at PPO₂ 1.6 the exact MOD is (1.6 / 0.50 − 1) × 10 = 22 m. The deepest stop within that is **21 m**, where the PPO₂ is 1.55.
+
+| Mix | MOD at 1.4 | Deco MOD at 1.6 |
+|---|---|---|
+| 32 % | 33 m | 39 m |
+| 50 % | 18 m | 21 m |
+| 80 % | 7 m | 9 m |
+| 100 % | 4 m | 6 m |
+
+If you set the calculator's PPO₂ limit to your max deco PPO₂ or higher, the MOD line is rounded to the stop grid too. The plan notes, bailout cylinder list, exports and prints also show the Deco MOD for bailout gases. A diluent used as open-circuit bailout is shown at the working PPO₂ limit instead, because bailing out at depth means exertion.
 
 ### EAD (Equivalent Air Depth — N₂ only)
 
@@ -78,6 +94,7 @@ Mix: **16/58 trimix** at **75 m**, PPO₂ limit 1.40
 | Result | Value |
 |---|---|
 | MOD | 77 m (1.4 / 0.16 − 1) × 10 |
+| Deco MOD | 90 m (1.6 / 0.16 − 1) × 10 |
 | PPO₂ at depth | 1.36 ata (0.16 × 8.5) |
 | EAD | 18 m ((1−0.16−0.58) ÷ 0.79 × 85 − 10) |
 | END | 26 m ((1−0.58) × 85 − 10) |
